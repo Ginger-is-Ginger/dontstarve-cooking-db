@@ -1,0 +1,249 @@
+{
+  "characters": [
+    {
+      "id": "wilson",
+      "name_zh": "威尔逊",
+      "name_en": "Wilson",
+      "favorite_food": "baconeggs",
+      "diet_rules": [],
+      "notes": "标准角色，没有饮食限制",
+      "affinity_multiplier": 1.2,
+      "affinity_tier": "AFFINITY_15_CALORIES_HUGE",
+      "affinity_bonus_hunger": 15,
+      "affinity_description": "食用该食物时饱食度按 1.2× 结算（即额外 +15 饱食），额外部分同样受新鲜度影响"
+    },
+    {
+      "id": "willow",
+      "name_zh": "薇洛",
+      "name_en": "Willow",
+      "favorite_food": "hotchili",
+      "diet_rules": [],
+      "notes": "免疫火焰伤害",
+      "affinity_multiplier": 1.4,
+      "affinity_tier": "AFFINITY_15_CALORIES_LARGE",
+      "affinity_bonus_hunger": 15,
+      "affinity_description": "食用该食物时饱食度按 1.4× 结算（即额外 +15 饱食），额外部分同样受新鲜度影响"
+    },
+    {
+      "id": "wolfgang",
+      "name_zh": "沃尔夫冈",
+      "name_en": "Wolfgang",
+      "favorite_food": "potato_cooked",
+      "diet_rules": [],
+      "notes": "饱食度上限 200，强壮状态伤害更高、掉饱食更快",
+      "affinity_multiplier": 1.6,
+      "affinity_tier": "AFFINITY_15_CALORIES_MED",
+      "affinity_bonus_hunger": 15,
+      "affinity_description": "食用该食物时饱食度按 1.6× 结算（即额外 +15 饱食），额外部分同样受新鲜度影响"
+    },
+    {
+      "id": "wendy",
+      "name_zh": "温蒂",
+      "name_en": "Wendy",
+      "favorite_food": "bananapop",
+      "diet_rules": [],
+      "notes": "攻击力 0.75x，理智上限 200",
+      "affinity_multiplier": 2.2,
+      "affinity_tier": "AFFINITY_15_CALORIES_SMALL",
+      "affinity_bonus_hunger": 15,
+      "affinity_description": "食用该食物时饱食度按 2.2× 结算（即额外 +15 饱食），额外部分同样受新鲜度影响"
+    },
+    {
+      "id": "wx78",
+      "name_zh": "WX-78",
+      "name_en": "WX-78",
+      "favorite_food": "butterflymuffin",
+      "diet_rules": [],
+      "notes": "不吃腐烂食物也不会受到惩罚；可用齿轮提升三围上限",
+      "affinity_multiplier": 1.4,
+      "affinity_tier": "AFFINITY_15_CALORIES_LARGE",
+      "affinity_bonus_hunger": 15,
+      "affinity_description": "食用该食物时饱食度按 1.4× 结算（即额外 +15 饱食），额外部分同样受新鲜度影响"
+    },
+    {
+      "id": "wickerbottom",
+      "name_zh": "薇克巴顿",
+      "name_en": "Wickerbottom",
+      "favorite_food": "surfnturf",
+      "diet_rules": [],
+      "notes": "过期食物收益更低（剩饭剩菜惩罚更重）",
+      "affinity_multiplier": 1.4,
+      "affinity_tier": "AFFINITY_15_CALORIES_LARGE",
+      "affinity_bonus_hunger": 15,
+      "affinity_description": "食用该食物时饱食度按 1.4× 结算（即额外 +15 饱食），额外部分同样受新鲜度影响"
+    },
+    {
+      "id": "woodie",
+      "name_zh": "伍迪",
+      "name_en": "Woodie",
+      "favorite_food": "honeynuggets",
+      "diet_rules": [],
+      "notes": "变身河狸时不能吃普通食物",
+      "affinity_multiplier": 1.4,
+      "affinity_tier": "AFFINITY_15_CALORIES_LARGE",
+      "affinity_bonus_hunger": 15,
+      "affinity_description": "食用该食物时饱食度按 1.4× 结算（即额外 +15 饱食），额外部分同样受新鲜度影响"
+    },
+    {
+      "id": "wes",
+      "name_zh": "韦斯",
+      "name_en": "Wes",
+      "favorite_food": "freshfruitcrepes",
+      "diet_rules": [],
+      "notes": "三围上限低（生命 75/饱食 75/理智 75）",
+      "affinity_multiplier": 1.1,
+      "affinity_tier": "AFFINITY_15_CALORIES_SUPERHUGE",
+      "affinity_bonus_hunger": 15,
+      "affinity_description": "食用该食物时饱食度按 1.1× 结算（即额外 +15 饱食），额外部分同样受新鲜度影响"
+    },
+    {
+      "id": "maxwell",
+      "name_zh": "麦斯威尔",
+      "name_en": "Maxwell",
+      "favorite_food": "lobsterdinner",
+      "diet_rules": [],
+      "notes": "生命上限仅 75",
+      "affinity_multiplier": 1.4,
+      "affinity_tier": "AFFINITY_15_CALORIES_LARGE",
+      "affinity_bonus_hunger": 15,
+      "affinity_description": "食用该食物时饱食度按 1.4× 结算（即额外 +15 饱食），额外部分同样受新鲜度影响"
+    },
+    {
+      "id": "wigfrid",
+      "name_zh": "薇格弗德",
+      "name_en": "Wigfrid",
+      "favorite_food": "turkeydinner",
+      "diet_rules": [
+        "meat_only"
+      ],
+      "notes": "只能吃肉食（含鱼、怪物肉）与甜点类食物",
+      "affinity_multiplier": 1.2,
+      "affinity_tier": "AFFINITY_15_CALORIES_HUGE",
+      "affinity_bonus_hunger": 15,
+      "affinity_description": "食用该食物时饱食度按 1.2× 结算（即额外 +15 饱食），额外部分同样受新鲜度影响"
+    },
+    {
+      "id": "webber",
+      "name_zh": "韦伯",
+      "name_en": "Webber",
+      "favorite_food": "icecream",
+      "diet_rules": [],
+      "notes": "可以吃怪物食物且不受伤害惩罚",
+      "affinity_multiplier": 1.6,
+      "affinity_tier": "AFFINITY_15_CALORIES_MED",
+      "affinity_bonus_hunger": 15,
+      "affinity_description": "食用该食物时饱食度按 1.6× 结算（即额外 +15 饱食），额外部分同样受新鲜度影响"
+    },
+    {
+      "id": "winona",
+      "name_zh": "薇诺娜",
+      "name_en": "Winona",
+      "favorite_food": "vegstinger",
+      "diet_rules": [],
+      "notes": "制作速度更快",
+      "affinity_multiplier": 1.6,
+      "affinity_tier": "AFFINITY_15_CALORIES_MED",
+      "affinity_bonus_hunger": 15,
+      "affinity_description": "食用该食物时饱食度按 1.6× 结算（即额外 +15 饱食），额外部分同样受新鲜度影响"
+    },
+    {
+      "id": "wortox",
+      "name_zh": "沃拓克斯",
+      "name_en": "Wortox",
+      "favorite_food": "pomegranate",
+      "diet_rules": [],
+      "notes": "吃食物只获得一半饱食度，但可从灵魂获取饱食",
+      "affinity_multiplier": 2.6,
+      "affinity_tier": "AFFINITY_15_CALORIES_TINY",
+      "affinity_bonus_hunger": 15,
+      "affinity_description": "食用该食物时饱食度按 2.6× 结算（即额外 +15 饱食），额外部分同样受新鲜度影响"
+    },
+    {
+      "id": "wormwood",
+      "name_zh": "沃姆伍德",
+      "name_en": "Wormwood",
+      "favorite_food": "cave_banana_cooked",
+      "diet_rules": [],
+      "notes": "吃食物不回复生命，需要靠肥料/阳光回血",
+      "affinity_multiplier": 2.2,
+      "affinity_tier": "AFFINITY_15_CALORIES_SMALL",
+      "affinity_bonus_hunger": 15,
+      "affinity_description": "食用该食物时饱食度按 2.2× 结算（即额外 +15 饱食），额外部分同样受新鲜度影响"
+    },
+    {
+      "id": "warly",
+      "name_zh": "沃利",
+      "name_en": "Warly",
+      "favorite_food": null,
+      "diet_rules": [],
+      "notes": "没有最喜欢的食物；只能吃自己用便携烹饪锅做的料理，重复吃同一种料理收益递减"
+    },
+    {
+      "id": "wurt",
+      "name_zh": "沃特",
+      "name_en": "Wurt",
+      "favorite_food": "durian",
+      "diet_rules": [
+        "no_meat"
+      ],
+      "notes": "素食者，不能吃肉类（含鱼、怪物食物）",
+      "affinity_multiplier": 1.6,
+      "affinity_tier": "AFFINITY_15_CALORIES_MED",
+      "affinity_bonus_hunger": 15,
+      "affinity_description": "食用该食物时饱食度按 1.6× 结算（即额外 +15 饱食），额外部分同样受新鲜度影响"
+    },
+    {
+      "id": "walter",
+      "name_zh": "沃尔特",
+      "name_en": "Walter",
+      "favorite_food": "trailmix",
+      "diet_rules": [],
+      "notes": "理智受伤害/夜晚影响的方式与其他角色不同",
+      "affinity_multiplier": 2.2,
+      "affinity_tier": "AFFINITY_15_CALORIES_SMALL",
+      "affinity_bonus_hunger": 15,
+      "affinity_description": "食用该食物时饱食度按 2.2× 结算（即额外 +15 饱食），额外部分同样受新鲜度影响"
+    },
+    {
+      "id": "wanda",
+      "name_zh": "旺达",
+      "name_en": "Wanda",
+      "favorite_food": "taffy",
+      "diet_rules": [],
+      "notes": "用年龄代替生命，越老伤害越高",
+      "affinity_multiplier": 1.6,
+      "affinity_tier": "AFFINITY_15_CALORIES_MED",
+      "affinity_bonus_hunger": 15,
+      "affinity_description": "食用该食物时饱食度按 1.6× 结算（即额外 +15 饱食），额外部分同样受新鲜度影响"
+    },
+    {
+      "id": "wonkey",
+      "name_zh": "温奇",
+      "name_en": "Wonkey",
+      "favorite_food": "cave_banana",
+      "diet_rules": [],
+      "notes": "诅咒形态，只能吃香蕉类食物",
+      "affinity_multiplier": 2.2,
+      "affinity_tier": "AFFINITY_15_CALORIES_SMALL",
+      "affinity_bonus_hunger": 15,
+      "affinity_description": "食用该食物时饱食度按 2.2× 结算（即额外 +15 饱食），额外部分同样受新鲜度影响"
+    }
+  ],
+  "diet_rules": {
+    "meat_only": {
+      "name_zh": "只吃肉食与甜点",
+      "allowed_food_types": [
+        "MEAT",
+        "GOODIES"
+      ],
+      "description": "薇格弗德只吃「肉类（含鱼、怪物）」与「甜点」类食物，蔬菜水果一律不吃。"
+    },
+    "no_meat": {
+      "name_zh": "素食",
+      "forbidden_food_types": [
+        "MEAT"
+      ],
+      "description": "沃特是素食者，不能吃「肉类」类型的食物（鱼类、怪物食物按肉类处理）。"
+    }
+  }
+}

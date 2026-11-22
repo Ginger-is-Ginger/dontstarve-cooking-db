@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>饥荒：联机版 · 食谱管理工具</title>
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍲</text></svg>">
+</head>
+<body>
+
+<header class="topbar">
+  <div class="brand">
+    <svg viewBox="0 0 48 48" class="logo" aria-hidden="true">
+      <path d="M8 22h32v4a16 16 0 0 1-32 0z" fill="currentColor" opacity=".9"/>
+      <rect x="5" y="17" width="38" height="6" rx="3" fill="currentColor"/>
+      <path d="M15 12c0-3 3-3 3-6M24 11c0-3 3-3 3-6M33 12c0-3 3-3 3-6"
+            stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" opacity=".55"/>
+    </svg>
+    <div>
+      <h1>食谱管理工具</h1>
+      <p>饥荒：联机版 · <span id="metaCounts">加载中…</span></p>
+    </div>
+  </div>
+
+  <nav class="tabs" id="tabs">
+    <button class="tab active" data-view="search">检索</button>
+    <button class="tab" data-view="cook">烹饪锅</button>
+    <button class="tab" data-view="recommend">推荐</button>
+    <button class="tab" data-view="combos">组合</button>
+    <button class="tab" data-view="database">数据库</button>
+    <button class="tab" data-view="characters">角色</button>
+    <button class="tab" data-view="mechanics">机制</button>
+  </nav>
+
+  <button class="icon-btn" id="themeToggle" title="切换明暗主题">🌙</button>
+</header>
+
+<main>
+
+  <!-- ======================= 检索 ======================= -->
+  <section class="view active" id="view-search">
+    <div class="split">
+      <div class="pane">
+        <div class="searchbar">
+          <input id="searchInput" type="search" placeholder="输入中文名 / 英文名 / 代码 id / 别名，例如：肉丸、dragonpie、回血">
+          <select id="searchKind">
+            <option value="">全部类别</option>
+            <option value="dish">仅料理</option>
+            <option value="ingredient">仅食材</option>
+          </select>
+          <select id="searchType"><option value="">全部食物类型</option></select>
+          <select id="searchCategory"><option value="">全部食材分类</option></select>
+        </div>
+        <p class="hint" id="searchHint">支持别名与错别字；输入「回血」「保暖」这类词会提示转到推荐。</p>
+        <div class="cards" id="searchResults"></div>
+      </div>
+      <aside class="pane detail-pane" id="detailPane">
+        <div class="empty">从左侧选一条，这里显示它的全部字段</div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ======================= 烹饪锅 ======================= -->
+  <section class="view" id="view-cook">
+    <div class="panel">
+      <div class="panel-head">
+        <h2>烹饪锅判定</h2>
+        <label class="switch">
+          <input type="checkbox" id="cookPortable">
+          <span>便携烹饪锅（含沃利专属配方）</span>
+        </label>
+      </div>
+      <p class="hint">
+        按游戏原始规则判定：4 个食材的食物值求和 → 逐条跑配方条件 → 取<b>优先级最高</b>的一组，
+        优先级并列时随机。<span id="cookSlotsInfo"></span>
+      </p>
+
+      <div class="chooser">
+        <input id="cookPicker" type="text" placeholder="搜索并添加食材（回车添加第一个匹配项）">
+        <div class="dropdown" id="cookDropdown"></div>
+      </div>
+
+      <div class="slots" id="cookSlots"></div>
+
+      <div class="row-actions">
+        <button class="btn primary" id="cookRun">开始烹饪</button>
+        <button class="btn" id="cookClear">清空</button>
+      </div>
+    </div>
+    <div id="cookResult"></div>
+  </section>
+
+  <!-- ======================= 推荐 ======================= -->
+  <section class="view" id="view-recommend">
+    <div class="panel">
+      <div class="panel-head"><h2>按需求推荐</h2></div>
+      <p class="hint">
+        需求可以留空。选择角色会叠加他/她最喜欢的食物加成；选择现有食材<b>只作排序参考</b>，
+        不会把其他食物过滤掉。
+      </p>
+
+      <div class="form-grid">
+        <label>角色
+          <select id="recCharacter"><option value="">（不指定）</option></select>
+        </label>
+        <label>结果数量
+          <select id="recTop">
+            <option>8</option><option selected>12</option><option>20</option><option>40</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="field">
+        <span class="field-label">功能需求（可多选）</span>
+        <div class="chips" id="recNeeds"></div>
+      </div>
+
+      <div class="field">
+        <span class="field-label">现有食材（可多选，只影响排序）</span>
+        <div class="chooser">
+          <input id="recPicker" type="text" placeholder="搜索并添加你手上的食材">
+          <div class="dropdown" id="recDropdown"></div>
+        </div>
+        <div class="chips" id="recHave"></div>
+      </div>
+
+      <div class="row-actions">
+        <button class="btn primary" id="recRun">生成推荐</button>
+        <button class="btn" id="recClear">清空条件</button>
+      </div>
+    </div>
+    <div id="recResult"></div>
+  </section>
+
+  <!-- ======================= 组合 ======================= -->
+  <section class="view" id="view-combos">
+    <div class="panel">
+      <div class="panel-head"><h2>我这些食材怎么配</h2></div>
+      <p class="hint">
+        把你的食材按真实的 4 格逐组枚举，算出每种产物出现的比例。重复添加同一种食材表示"我有 N 个"。
+      </p>
+      <div class="chooser">
+        <input id="comboPicker" type="text" placeholder="搜索并添加手上的食材（可重复添加）">
+        <div class="dropdown" id="comboDropdown"></div>
+      </div>
+      <div class="chips" id="comboHave"></div>
+      <div class="row-actions">
+        <button class="btn primary" id="comboRun">算出可行组合</button>
+        <button class="btn" id="comboClear">清空</button>
+      </div>
+    </div>
+    <div id="comboResult"></div>
+  </section>
+
+  <!-- ======================= 数据库 ======================= -->
+  <section class="view" id="view-database">
+    <div class="split">
+      <div class="pane">
+        <div class="searchbar">
+          <input id="dbQuery" type="search" placeholder="搜索名称 / 英文名 / 代码 id / 别名，例如：蜂蜜、honey">
+          <button class="btn" id="dbClear">清空搜索</button>
+        </div>
+        <div class="searchbar">
+          <select id="dbKind">
+            <option value="">全部类别</option>
+            <option value="dish">仅料理</option>
+            <option value="ingredient">仅食材</option>
+          </select>
+          <select id="dbType"><option value="">全部食物类型</option></select>
+          <select id="dbDiet"><option value="">全部饮食</option></select>
+          <select id="dbEffect"><option value="">全部效果</option></select>
+          <select id="dbSort">
+            <option value="name">按名称</option>
+            <option value="hunger">按饱食度</option>
+            <option value="health">按生命回复</option>
+            <option value="sanity">按理智回复</option>
+            <option value="perish">按保质期</option>
+          </select>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table" id="dbTable">
+            <thead>
+              <tr><th>中文名</th><th>英文名</th><th>代码 id</th><th>类别</th>
+                  <th>食物类型</th><th>饱食</th><th>理智</th><th>生命</th>
+                  <th>保质期</th><th>堆叠</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <p class="hint" id="dbCount"></p>
+      </div>
+      <aside class="pane detail-pane" id="dbDetail">
+        <div class="empty">点击表格任意一行查看详情</div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ======================= 角色 ======================= -->
+  <section class="view" id="view-characters">
+    <div class="panel">
+      <div class="panel-head"><h2>角色与最喜欢的食物</h2></div>
+      <p class="hint">
+        每个角色有 1 个最喜欢的食物，食用时饱食度按倍率结算（等价于额外 +15 饱食），额外部分同样受新鲜度影响。
+      </p>
+    </div>
+    <div class="char-grid" id="charGrid"></div>
+  </section>
+
+  <!-- ======================= 机制 ======================= -->
+  <section class="view" id="view-mechanics">
+    <article class="panel doc" id="mechanicsDoc"></article>
+  </section>
+
+</main>
+
+<div id="toast" class="toast"></div>
+
+<script src="/app.js"></script>
+</body>
+</html>

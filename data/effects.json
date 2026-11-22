@@ -1,0 +1,314 @@
+{
+  "effects": [
+    {
+      "id": "health_value",
+      "name_zh": "直接回复生命",
+      "description": "吃下去立刻回复的生命值"
+    },
+    {
+      "id": "hunger_value",
+      "name_zh": "回复饥饿",
+      "description": "吃下去立刻回复的饱食度"
+    },
+    {
+      "id": "sanity_value",
+      "name_zh": "回复理智",
+      "description": "吃下去立刻回复的理智值"
+    },
+    {
+      "id": "health_regen",
+      "name_zh": "持续回复生命",
+      "description": "一段时间内不断回复生命（如彩虹糖豆）"
+    },
+    {
+      "id": "sanity_regen",
+      "name_zh": "持续回复理智",
+      "description": "一段时间内不断回复理智（如舒缓茶）"
+    },
+    {
+      "id": "hunger_regen",
+      "name_zh": "持续回复饥饿",
+      "description": "一段时间内不断回复饱食度"
+    },
+    {
+      "id": "warm",
+      "name_zh": "升温 / 保暖",
+      "description": "食用后体温 +40，用于防冻伤"
+    },
+    {
+      "id": "cold",
+      "name_zh": "降温 / 防过热",
+      "description": "食用后体温 -40，用于防过热"
+    },
+    {
+      "id": "light",
+      "name_zh": "发光",
+      "description": "食用后角色自身发光"
+    },
+    {
+      "id": "sleep_resist",
+      "name_zh": "抵抗困倦",
+      "description": "清除或免疫睡眠/困倦状态"
+    },
+    {
+      "id": "electric_attack",
+      "name_zh": "电击攻击",
+      "description": "攻击附带闪电伤害"
+    },
+    {
+      "id": "dry",
+      "name_zh": "防潮 / 防水",
+      "description": "免疫潮湿与雨水"
+    },
+    {
+      "id": "nochill",
+      "name_zh": "免疫寒冷",
+      "description": "一段时间内不会感到寒冷"
+    },
+    {
+      "id": "sleep",
+      "name_zh": "强制入睡",
+      "description": "食用后立刻入睡（可用来脱离危险）"
+    },
+    {
+      "id": "long_shelf",
+      "name_zh": "超长保质",
+      "description": "几乎不会腐烂，适合长期储备"
+    },
+    {
+      "id": "no_monster",
+      "name_zh": "非怪物食物",
+      "description": "不含怪物食物成分，不会掉理智/生命"
+    },
+    {
+      "id": "cheap",
+      "name_zh": "材料廉价",
+      "description": "所需食材常见、容易获得"
+    }
+  ],
+  "needs": [
+    {
+      "id": "heal",
+      "name_zh": "回复生命",
+      "aliases": [
+        "回血",
+        "生命",
+        "血量",
+        "治疗",
+        "奶血",
+        "hp"
+      ],
+      "satisfying_effects": [
+        {
+          "effect": "health_value",
+          "weight": 1.0
+        },
+        {
+          "effect": "health_regen",
+          "weight": 0.95
+        }
+      ],
+      "derived": false
+    },
+    {
+      "id": "hunger",
+      "name_zh": "回复饥饿",
+      "aliases": [
+        "饱食",
+        "饱食度",
+        "吃饱",
+        "饥饿",
+        "填肚子",
+        "hunger"
+      ],
+      "satisfying_effects": [
+        {
+          "effect": "hunger_value",
+          "weight": 1.0
+        },
+        {
+          "effect": "hunger_regen",
+          "weight": 0.8
+        }
+      ],
+      "derived": false
+    },
+    {
+      "id": "sanity",
+      "name_zh": "回复理智",
+      "aliases": [
+        "理智",
+        "san",
+        "san值",
+        "理智值",
+        "心理健康"
+      ],
+      "satisfying_effects": [
+        {
+          "effect": "sanity_value",
+          "weight": 1.0
+        },
+        {
+          "effect": "sanity_regen",
+          "weight": 0.9
+        }
+      ],
+      "derived": false
+    },
+    {
+      "id": "cooling",
+      "name_zh": "降温 / 防过热",
+      "aliases": [
+        "降温",
+        "凉爽",
+        "解暑",
+        "防中暑",
+        "过热",
+        "夏天"
+      ],
+      "satisfying_effects": [
+        {
+          "effect": "cold",
+          "weight": 1.0
+        }
+      ],
+      "derived": false
+    },
+    {
+      "id": "warming",
+      "name_zh": "保暖 / 防冻伤",
+      "aliases": [
+        "保暖",
+        "热食",
+        "防冷",
+        "冻伤",
+        "冬天"
+      ],
+      "satisfying_effects": [
+        {
+          "effect": "warm",
+          "weight": 1.0
+        }
+      ],
+      "derived": false
+    },
+    {
+      "id": "light",
+      "name_zh": "照明",
+      "aliases": [
+        "发光",
+        "照明",
+        "夜视",
+        "光源",
+        "照亮"
+      ],
+      "satisfying_effects": [
+        {
+          "effect": "light",
+          "weight": 1.0
+        }
+      ],
+      "derived": false
+    },
+    {
+      "id": "sleep_resist",
+      "name_zh": "抵抗困倦",
+      "aliases": [
+        "失眠",
+        "困",
+        "睡眠",
+        "醒脑",
+        "抗催眠"
+      ],
+      "satisfying_effects": [
+        {
+          "effect": "sleep_resist",
+          "weight": 1.0
+        }
+      ],
+      "derived": false
+    },
+    {
+      "id": "combat",
+      "name_zh": "战斗增益",
+      "aliases": [
+        "战斗力",
+        "电击",
+        "打架",
+        "输出",
+        "buff"
+      ],
+      "satisfying_effects": [
+        {
+          "effect": "electric_attack",
+          "weight": 1.0
+        }
+      ],
+      "derived": false
+    },
+    {
+      "id": "dry",
+      "name_zh": "防潮 / 防水",
+      "aliases": [
+        "防潮",
+        "防水",
+        "下雨",
+        "潮湿",
+        "湿透"
+      ],
+      "satisfying_effects": [
+        {
+          "effect": "dry",
+          "weight": 1.0
+        }
+      ],
+      "derived": false
+    },
+    {
+      "id": "shelf",
+      "name_zh": "长期保存",
+      "aliases": [
+        "保存",
+        "储存",
+        "耐放",
+        "保质期",
+        "不腐烂",
+        "囤货"
+      ],
+      "satisfying_effects": [
+        {
+          "effect": "long_shelf",
+          "weight": 1.0
+        }
+      ],
+      "derived": false
+    },
+    {
+      "id": "efficiency",
+      "name_zh": "性价比 / 省食材",
+      "aliases": [
+        "性价比",
+        "省",
+        "便宜",
+        "划算",
+        "高效",
+        "低消耗"
+      ],
+      "satisfying_effects": null,
+      "derived": true
+    },
+    {
+      "id": "safe",
+      "name_zh": "无负面效果",
+      "aliases": [
+        "副作用",
+        "不掉理智",
+        "安全",
+        "不扣血",
+        "无毒"
+      ],
+      "satisfying_effects": null,
+      "derived": true
+    }
+  ]
+}

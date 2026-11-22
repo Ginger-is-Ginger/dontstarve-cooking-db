@@ -1,0 +1,627 @@
+{
+ "meta": {
+  "note": "由 tools/build_wiki_links.py 通过 wiki.gg 中文站 API 解析",
+  "host": "https://dontstarve.wiki.gg/zh",
+  "resolved": 154,
+  "total": 190,
+  "search_url_template": "https://dontstarve.wiki.gg/zh/index.php?search="
+ },
+ "links": {
+  "acorn": {
+   "title": "白樺堅果",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E7%99%BD%E6%A8%BA%E5%A0%85%E6%9E%9C"
+  },
+  "acorn_cooked": {
+   "title": "白樺堅果",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E7%99%BD%E6%A8%BA%E5%A0%85%E6%9E%9C"
+  },
+  "asparagus": {
+   "title": "芦笋",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%8A%A6%E7%AC%8B"
+  },
+  "asparagussoup": {
+   "title": "芦笋汤",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%8A%A6%E7%AC%8B%E6%B1%A4"
+  },
+  "baconeggs": {
+   "title": "培根煎蛋",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E5%9F%B9%E6%A0%B9%E7%85%8E%E8%9B%8B"
+  },
+  "bananapop": {
+   "title": "香蕉冻",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E9%A6%99%E8%95%89%E5%86%BB"
+  },
+  "batwing": {
+   "title": "洞穴蝙蝠翅膀",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E6%B4%9E%E7%A9%B4%E8%9D%99%E8%9D%A0%E7%BF%85%E8%86%80"
+  },
+  "batwing_cooked": {
+   "title": "洞穴蝙蝠翅膀",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E6%B4%9E%E7%A9%B4%E8%9D%99%E8%9D%A0%E7%BF%85%E8%86%80"
+  },
+  "berries": {
+   "title": "漿果",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E6%BC%BF%E6%9E%9C"
+  },
+  "berries_cooked": {
+   "title": "漿果",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E6%BC%BF%E6%9E%9C"
+  },
+  "berries_juicy": {
+   "title": "多汁漿果",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E5%A4%9A%E6%B1%81%E6%BC%BF%E6%9E%9C"
+  },
+  "berries_juicy_cooked": {
+   "title": "多汁漿果",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E5%A4%9A%E6%B1%81%E6%BC%BF%E6%9E%9C"
+  },
+  "blue_cap": {
+   "title": "藍蘑菇",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%97%8D%E8%98%91%E8%8F%87"
+  },
+  "blue_cap_cooked": {
+   "title": "蘑菇",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%98%91%E8%8F%87"
+  },
+  "boneshard": {
+   "title": "骨頭碎片",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E9%AA%A8%E9%A0%AD%E7%A2%8E%E7%89%87"
+  },
+  "bonesoup": {
+   "title": "骨頭湯",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E9%AA%A8%E9%A0%AD%E6%B9%AF"
+  },
+  "bonestew": {
+   "title": "炖肉汤",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E7%82%96%E8%82%89%E6%B1%A4"
+  },
+  "bunnystew": {
+   "title": "炖兔子",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E7%82%96%E5%85%94%E5%AD%90"
+  },
+  "butter": {
+   "title": "黃油",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E9%BB%83%E6%B2%B9"
+  },
+  "butterflymuffin": {
+   "title": "蝴蝶松饼",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%9D%B4%E8%9D%B6%E6%9D%BE%E9%A5%BC"
+  },
+  "butterflywings": {
+   "title": "蝴蝶翅膀",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%9D%B4%E8%9D%B6%E7%BF%85%E8%86%80"
+  },
+  "cactus_flower": {
+   "title": "仙人掌花",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E4%BB%99%E4%BA%BA%E6%8E%8C%E8%8A%B1"
+  },
+  "cactus_meat": {
+   "title": "仙人掌肉",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E4%BB%99%E4%BA%BA%E6%8E%8C%E8%82%89"
+  },
+  "cactus_meat_cooked": {
+   "title": "仙人掌肉",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E4%BB%99%E4%BA%BA%E6%8E%8C%E8%82%89"
+  },
+  "californiaroll": {
+   "title": "加州卷",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E5%8A%A0%E5%B7%9E%E5%8D%B7"
+  },
+  "carrot": {
+   "title": "胡蘿蔔",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%83%A1%E8%98%BF%E8%94%94"
+  },
+  "carrot_cooked": {
+   "title": "胡蘿蔔",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%83%A1%E8%98%BF%E8%94%94"
+  },
+  "cave_banana": {
+   "title": "香蕉",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E9%A6%99%E8%95%89"
+  },
+  "ceviche": {
+   "title": "酸橘汁醃魚",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E9%85%B8%E6%A9%98%E6%B1%81%E9%86%83%E9%AD%9A"
+  },
+  "corn": {
+   "title": "玉米",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E7%8E%89%E7%B1%B3"
+  },
+  "corn_cooked": {
+   "title": "玉米",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E7%8E%89%E7%B1%B3"
+  },
+  "dragonchilisalad": {
+   "title": "辣龙椒沙拉",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%BE%A3%E9%BE%99%E6%A4%92%E6%B2%99%E6%8B%89"
+  },
+  "dragonfruit": {
+   "title": "火龙果",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E7%81%AB%E9%BE%99%E6%9E%9C"
+  },
+  "dragonfruit_cooked": {
+   "title": "火龙果",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E7%81%AB%E9%BE%99%E6%9E%9C"
+  },
+  "dragonpie": {
+   "title": "火龙果派",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E7%81%AB%E9%BE%99%E6%9E%9C%E6%B4%BE"
+  },
+  "drumstick": {
+   "title": "雞腿",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E9%9B%9E%E8%85%BF"
+  },
+  "drumstick_cooked": {
+   "title": "雞腿",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E9%9B%9E%E8%85%BF"
+  },
+  "durian": {
+   "title": "榴莲",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E6%A6%B4%E8%8E%B2"
+  },
+  "durian_cooked": {
+   "title": "榴莲",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E6%A6%B4%E8%8E%B2"
+  },
+  "dustmeringue": {
+   "title": "琥珀美食",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E7%90%A5%E7%8F%80%E7%BE%8E%E9%A3%9F"
+  },
+  "eel": {
+   "title": "鰻魚",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E9%B0%BB%E9%AD%9A"
+  },
+  "eel_cooked": {
+   "title": "鰻魚",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E9%B0%BB%E9%AD%9A"
+  },
+  "egg": {
+   "title": "蛋",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%9B%8B"
+  },
+  "egg_cooked": {
+   "title": "蛋",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%9B%8B"
+  },
+  "eggplant": {
+   "title": "茄子",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%8C%84%E5%AD%90"
+  },
+  "eggplant_cooked": {
+   "title": "茄子",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%8C%84%E5%AD%90"
+  },
+  "fig": {
+   "title": "无花果",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E6%97%A0%E8%8A%B1%E6%9E%9C"
+  },
+  "fig_cooked": {
+   "title": "无花果",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E6%97%A0%E8%8A%B1%E6%9E%9C"
+  },
+  "fishmeat": {
+   "title": "魚",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E9%AD%9A"
+  },
+  "fishmeat_cooked": {
+   "title": "魚",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E9%AD%9A"
+  },
+  "fishmeat_small": {
+   "title": "小魚肉",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E5%B0%8F%E9%AD%9A%E8%82%89"
+  },
+  "fishmeat_small_cooked": {
+   "title": "小魚肉",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E5%B0%8F%E9%AD%9A%E8%82%89"
+  },
+  "fishsticks": {
+   "title": "炸鱼排",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E7%82%B8%E9%B1%BC%E6%8E%92"
+  },
+  "fishtacos": {
+   "title": "魚塔可",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E9%AD%9A%E5%A1%94%E5%8F%AF"
+  },
+  "flowersalad": {
+   "title": "花沙拉",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%8A%B1%E6%B2%99%E6%8B%89"
+  },
+  "freshfruitcrepes": {
+   "title": "鲜果可丽饼",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E9%B2%9C%E6%9E%9C%E5%8F%AF%E4%B8%BD%E9%A5%BC"
+  },
+  "frogfishbowl": {
+   "title": "藍帶魚排",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%97%8D%E5%B8%B6%E9%AD%9A%E6%8E%92"
+  },
+  "frogglebunwich": {
+   "title": "蛙腿三明治",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%9B%99%E8%85%BF%E4%B8%89%E6%98%8E%E6%B2%BB"
+  },
+  "froglegs": {
+   "title": "青蛙腿",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E9%9D%92%E8%9B%99%E8%85%BF"
+  },
+  "froglegs_cooked": {
+   "title": "青蛙腿",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E9%9D%92%E8%9B%99%E8%85%BF"
+  },
+  "frozenbananadaiquiri": {
+   "title": "冰香蕉冻唇蜜",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E5%86%B0%E9%A6%99%E8%95%89%E5%86%BB%E5%94%87%E8%9C%9C"
+  },
+  "fruitmedley": {
+   "title": "水果拼盤",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E6%B0%B4%E6%9E%9C%E6%8B%BC%E7%9B%A4"
+  },
+  "glowberrymousse": {
+   "title": "发光浆果慕斯",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E5%8F%91%E5%85%89%E6%B5%86%E6%9E%9C%E6%85%95%E6%96%AF"
+  },
+  "goatmilk": {
+   "title": "带电的羊奶",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E5%B8%A6%E7%94%B5%E7%9A%84%E7%BE%8A%E5%A5%B6"
+  },
+  "green_cap": {
+   "title": "蘑菇",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%98%91%E8%8F%87"
+  },
+  "green_cap_cooked": {
+   "title": "蘑菇",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%98%91%E8%8F%87"
+  },
+  "guacamole": {
+   "title": "鳄梨酱",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E9%B3%84%E6%A2%A8%E9%85%B1"
+  },
+  "honey": {
+   "title": "蜂蜜",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%9C%82%E8%9C%9C"
+  },
+  "honeycomb": {
+   "title": "蜂窩",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%9C%82%E7%AA%A9"
+  },
+  "honeyham": {
+   "title": "蜜汁火腿",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%9C%9C%E6%B1%81%E7%81%AB%E8%85%BF"
+  },
+  "honeynuggets": {
+   "title": "蜜汁卤肉",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%9C%9C%E6%B1%81%E5%8D%A4%E8%82%89"
+  },
+  "hotchili": {
+   "title": "辣椒炖肉",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%BE%A3%E6%A4%92%E7%82%96%E8%82%89"
+  },
+  "ice": {
+   "title": "冰",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E5%86%B0"
+  },
+  "icecream": {
+   "title": "冰淇淋",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E5%86%B0%E6%B7%87%E6%B7%8B"
+  },
+  "jammypreserves": {
+   "title": "果酱",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E6%9E%9C%E9%85%B1"
+  },
+  "jellybean": {
+   "title": "彩虹糖豆",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E5%BD%A9%E8%99%B9%E7%B3%96%E8%B1%86"
+  },
+  "kabobs": {
+   "title": "肉串",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%82%89%E4%B8%B2"
+  },
+  "kelp": {
+   "title": "海带叶",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E6%B5%B7%E5%B8%A6%E5%8F%B6"
+  },
+  "kelp_cooked": {
+   "title": "海带叶",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E6%B5%B7%E5%B8%A6%E5%8F%B6"
+  },
+  "kelp_dried": {
+   "title": "干海带叶",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E5%B9%B2%E6%B5%B7%E5%B8%A6%E5%8F%B6"
+  },
+  "leafloaf": {
+   "title": "葉肉糕",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%91%89%E8%82%89%E7%B3%95"
+  },
+  "leafymeatburger": {
+   "title": "素食堡",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E7%B4%A0%E9%A3%9F%E5%A0%A1"
+  },
+  "leafymeatsouffle": {
+   "title": "果凍沙拉",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E6%9E%9C%E5%87%8D%E6%B2%99%E6%8B%89"
+  },
+  "lichen": {
+   "title": "苔藓",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%8B%94%E8%97%93"
+  },
+  "lightninggoathorn": {
+   "title": "伏特山羊角",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E4%BC%8F%E7%89%B9%E5%B1%B1%E7%BE%8A%E8%A7%92"
+  },
+  "lobsterdinner": {
+   "title": "龙虾正餐",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E9%BE%99%E8%99%BE%E6%AD%A3%E9%A4%90"
+  },
+  "mandrake": {
+   "title": "曼德拉草",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E6%9B%BC%E5%BE%B7%E6%8B%89%E8%8D%89"
+  },
+  "mandrake_cooked": {
+   "title": "曼德拉草",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E6%9B%BC%E5%BE%B7%E6%8B%89%E8%8D%89"
+  },
+  "mandrakesoup": {
+   "title": "曼德拉草汤",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E6%9B%BC%E5%BE%B7%E6%8B%89%E8%8D%89%E6%B1%A4"
+  },
+  "mashedpotatoes": {
+   "title": "奶油土豆泥",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E5%A5%B6%E6%B2%B9%E5%9C%9F%E8%B1%86%E6%B3%A5"
+  },
+  "meat": {
+   "title": "大肉",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E5%A4%A7%E8%82%89"
+  },
+  "meat_cooked": {
+   "title": "大肉",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E5%A4%A7%E8%82%89"
+  },
+  "meat_dried": {
+   "title": "肉乾",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%82%89%E4%B9%BE"
+  },
+  "meatballs": {
+   "title": "肉丸",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%82%89%E4%B8%B8"
+  },
+  "meatysalad": {
+   "title": "牛肉綠葉菜",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E7%89%9B%E8%82%89%E7%B6%A0%E8%91%89%E8%8F%9C"
+  },
+  "mole": {
+   "title": "鼴鼠",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E9%BC%B4%E9%BC%A0"
+  },
+  "monsterlasagna": {
+   "title": "怪物千层饼",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E6%80%AA%E7%89%A9%E5%8D%83%E5%B1%82%E9%A5%BC"
+  },
+  "monstermeat": {
+   "title": "怪物肉",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E6%80%AA%E7%89%A9%E8%82%89"
+  },
+  "monstermeat_cooked": {
+   "title": "怪物肉",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E6%80%AA%E7%89%A9%E8%82%89"
+  },
+  "monstermeat_dried": {
+   "title": "怪物肉乾",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E6%80%AA%E7%89%A9%E8%82%89%E4%B9%BE"
+  },
+  "monstertartare": {
+   "title": "韃靼怪物肉",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E9%9F%83%E9%9D%BC%E6%80%AA%E7%89%A9%E8%82%89"
+  },
+  "moon_cap": {
+   "title": "月亮蘑菇",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E6%9C%88%E4%BA%AE%E8%98%91%E8%8F%87"
+  },
+  "moon_cap_cooked": {
+   "title": "月亮蘑菇",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E6%9C%88%E4%BA%AE%E8%98%91%E8%8F%87"
+  },
+  "moonbutterflywings": {
+   "title": "月蛾翅膀",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E6%9C%88%E8%9B%BE%E7%BF%85%E8%86%80"
+  },
+  "moqueca": {
+   "title": "海鮮雜燴",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E6%B5%B7%E9%AE%AE%E9%9B%9C%E7%87%B4"
+  },
+  "nightmarefuel": {
+   "title": "噩梦燃料",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E5%99%A9%E6%A2%A6%E7%87%83%E6%96%99"
+  },
+  "onion": {
+   "title": "洋葱",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E6%B4%8B%E8%91%B1"
+  },
+  "pepper": {
+   "title": "辣椒",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%BE%A3%E6%A4%92"
+  },
+  "pepper_cooked": {
+   "title": "辣椒",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%BE%A3%E6%A4%92"
+  },
+  "perogies": {
+   "title": "波兰水饺",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E6%B3%A2%E5%85%B0%E6%B0%B4%E9%A5%BA"
+  },
+  "plantmeat": {
+   "title": "葉肉",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%91%89%E8%82%89"
+  },
+  "plantmeat_cooked": {
+   "title": "葉肉",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%91%89%E8%82%89"
+  },
+  "pomegranate": {
+   "title": "石榴",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E7%9F%B3%E6%A6%B4"
+  },
+  "pomegranate_cooked": {
+   "title": "石榴",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E7%9F%B3%E6%A6%B4"
+  },
+  "potato": {
+   "title": "土豆",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E5%9C%9F%E8%B1%86"
+  },
+  "potato_cooked": {
+   "title": "土豆",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E5%9C%9F%E8%B1%86"
+  },
+  "powcake": {
+   "title": "粉末蛋糕",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E7%B2%89%E6%9C%AB%E8%9B%8B%E7%B3%95"
+  },
+  "pumpkin": {
+   "title": "南瓜",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E5%8D%97%E7%93%9C"
+  },
+  "pumpkin_cooked": {
+   "title": "南瓜",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E5%8D%97%E7%93%9C"
+  },
+  "pumpkincookie": {
+   "title": "南瓜饼干",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E5%8D%97%E7%93%9C%E9%A5%BC%E5%B9%B2"
+  },
+  "ratatouille": {
+   "title": "蔬菜杂烩",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%94%AC%E8%8F%9C%E6%9D%82%E7%83%A9"
+  },
+  "red_cap": {
+   "title": "蘑菇",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%98%91%E8%8F%87"
+  },
+  "red_cap_cooked": {
+   "title": "蘑菇",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%98%91%E8%8F%87"
+  },
+  "refined_dust": {
+   "title": "尘土块",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E5%B0%98%E5%9C%9F%E5%9D%97"
+  },
+  "royal_jelly": {
+   "title": "蜂王漿",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%9C%82%E7%8E%8B%E6%BC%BF"
+  },
+  "seafoodgumbo": {
+   "title": "海鮮秋葵湯",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E6%B5%B7%E9%AE%AE%E7%A7%8B%E8%91%B5%E6%B9%AF"
+  },
+  "seeds": {
+   "title": "種子",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E7%A8%AE%E5%AD%90"
+  },
+  "smallmeat": {
+   "title": "小肉塊",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E5%B0%8F%E8%82%89%E5%A1%8A"
+  },
+  "smallmeat_cooked": {
+   "title": "小肉塊",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E5%B0%8F%E8%82%89%E5%A1%8A"
+  },
+  "smallmeat_dried": {
+   "title": "小肉乾",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E5%B0%8F%E8%82%89%E4%B9%BE"
+  },
+  "stuffedeggplant": {
+   "title": "酿茄子",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E9%85%BF%E8%8C%84%E5%AD%90"
+  },
+  "surfnturf": {
+   "title": "海鲜牛排",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E6%B5%B7%E9%B2%9C%E7%89%9B%E6%8E%92"
+  },
+  "taffy": {
+   "title": "太妃糖",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E5%A4%AA%E5%A6%83%E7%B3%96"
+  },
+  "tallbirdegg": {
+   "title": "高腳鳥蛋",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E9%AB%98%E8%85%B3%E9%B3%A5%E8%9B%8B"
+  },
+  "tallbirdegg_cooked": {
+   "title": "高腳鳥蛋",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E9%AB%98%E8%85%B3%E9%B3%A5%E8%9B%8B"
+  },
+  "tomato": {
+   "title": "番茄",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E7%95%AA%E8%8C%84"
+  },
+  "tomato_cooked": {
+   "title": "番茄",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E7%95%AA%E8%8C%84"
+  },
+  "trailmix": {
+   "title": "什锦干果",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E4%BB%80%E9%94%A6%E5%B9%B2%E6%9E%9C"
+  },
+  "trunk_cooked": {
+   "title": "象鼻",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%B1%A1%E9%BC%BB"
+  },
+  "trunk_summer": {
+   "title": "象鼻",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%B1%A1%E9%BC%BB"
+  },
+  "trunk_winter": {
+   "title": "象鼻",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%B1%A1%E9%BC%BB"
+  },
+  "turkeydinner": {
+   "title": "火鸡正餐",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E7%81%AB%E9%B8%A1%E6%AD%A3%E9%A4%90"
+  },
+  "twigs": {
+   "title": "樹枝",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E6%A8%B9%E6%9E%9D"
+  },
+  "unagi": {
+   "title": "鰻魚壽司",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E9%B0%BB%E9%AD%9A%E5%A3%BD%E5%8F%B8"
+  },
+  "vegstinger": {
+   "title": "蔬菜鸡尾酒",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%94%AC%E8%8F%9C%E9%B8%A1%E5%B0%BE%E9%85%92"
+  },
+  "voltgoatjelly": {
+   "title": "伏特羊肉冻",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E4%BC%8F%E7%89%B9%E7%BE%8A%E8%82%89%E5%86%BB"
+  },
+  "waffles": {
+   "title": "华夫饼",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E5%8D%8E%E5%A4%AB%E9%A5%BC"
+  },
+  "watermelon": {
+   "title": "西瓜",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%A5%BF%E7%93%9C"
+  },
+  "watermelon_cooked": {
+   "title": "西瓜",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%A5%BF%E7%93%9C"
+  },
+  "watermelonicle": {
+   "title": "西瓜冰",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%A5%BF%E7%93%9C%E5%86%B0"
+  },
+  "wetgoop": {
+   "title": "失敗料理",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E5%A4%B1%E6%95%97%E6%96%99%E7%90%86"
+  },
+  "wobster_sheller_land": {
+   "title": "龍蝦",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E9%BE%8D%E8%9D%A6"
+  },
+  "wormlight": {
+   "title": "光莓",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E5%85%89%E8%8E%93"
+  },
+  "wormlight_lesser": {
+   "title": "較弱光莓",
+   "url": "https://dontstarve.wiki.gg/zh/wiki/%E8%BC%83%E5%BC%B1%E5%85%89%E8%8E%93"
+  }
+ }
+}

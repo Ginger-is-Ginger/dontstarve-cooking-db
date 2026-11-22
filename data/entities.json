@@ -1,0 +1,3934 @@
+{
+  "meta": {
+    "game": "Don't Starve Together",
+    "scope": "食材与生食实体（含烹饪锅可用材料）",
+    "count": 110
+  },
+  "entities": [
+    {
+      "id": "meat",
+      "name_zh": "大肉",
+      "name_en": "Meat",
+      "kind": "ingredient",
+      "food_type": "MEAT",
+      "food_type_zh": "肉类",
+      "ingredient_category": "肉类",
+      "cook_values": {
+        "meat": 1
+      },
+      "stats": {
+        "hunger": 25,
+        "sanity": -10,
+        "health": 1
+      },
+      "perish_days": 6,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "击杀野牛/猪人/兔人等；猪人喂食后也会掉落",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "生吃扣理智；可做成肉干",
+      "effect_tags": [
+        "has_penalty",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 2
+    },
+    {
+      "id": "meat_cooked",
+      "name_zh": "熟大肉",
+      "name_en": "Cooked Meat",
+      "kind": "ingredient",
+      "food_type": "MEAT",
+      "food_type_zh": "肉类",
+      "ingredient_category": "肉类",
+      "cook_values": {
+        "meat": 1,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 25,
+        "sanity": 0,
+        "health": 3
+      },
+      "perish_days": 10,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把大肉放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 2
+    },
+    {
+      "id": "meat_dried",
+      "name_zh": "肉干",
+      "name_en": "Jerky",
+      "kind": "ingredient",
+      "food_type": "MEAT",
+      "food_type_zh": "肉类",
+      "ingredient_category": "肉类",
+      "cook_values": {
+        "meat": 1,
+        "dried": 1
+      },
+      "stats": {
+        "hunger": 25,
+        "sanity": 15,
+        "health": 20
+      },
+      "perish_days": 20,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把大肉挂到晒肉架上晾干",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked",
+        "dried"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "dried",
+        "health_value",
+        "hunger_value",
+        "long_shelf",
+        "sanity_value"
+      ],
+      "rarity": 2
+    },
+    {
+      "id": "monstermeat",
+      "name_zh": "怪物肉",
+      "name_en": "Monster Meat",
+      "kind": "ingredient",
+      "food_type": "MEAT",
+      "food_type_zh": "肉类",
+      "ingredient_category": "肉类",
+      "cook_values": {
+        "meat": 1,
+        "monster": 1
+      },
+      "stats": {
+        "hunger": 18.75,
+        "sanity": -15,
+        "health": -20
+      },
+      "perish_days": 6,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "击杀蜘蛛/猎犬/触手等怪物；猪人变身也会掉落",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "生吃大幅扣生命与理智，是「怪物食物」",
+      "effect_tags": [
+        "has_penalty",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "monstermeat_cooked",
+      "name_zh": "熟怪物肉",
+      "name_en": "Cooked Monster Meat",
+      "kind": "ingredient",
+      "food_type": "MEAT",
+      "food_type_zh": "肉类",
+      "ingredient_category": "肉类",
+      "cook_values": {
+        "meat": 1,
+        "monster": 1,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 18.75,
+        "sanity": -10,
+        "health": -3
+      },
+      "perish_days": 15,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把怪物肉放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "has_penalty",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "monstermeat_dried",
+      "name_zh": "怪物肉干",
+      "name_en": "Monster Jerky",
+      "kind": "ingredient",
+      "food_type": "MEAT",
+      "food_type_zh": "肉类",
+      "ingredient_category": "肉类",
+      "cook_values": {
+        "meat": 1,
+        "monster": 1,
+        "dried": 1
+      },
+      "stats": {
+        "hunger": 18.75,
+        "sanity": -5,
+        "health": -3
+      },
+      "perish_days": 20,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把怪物肉挂到晒肉架上晾干",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked",
+        "dried"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "dried",
+        "has_penalty",
+        "hunger_value",
+        "long_shelf"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "smallmeat",
+      "name_zh": "小肉",
+      "name_en": "Morsel",
+      "kind": "ingredient",
+      "food_type": "MEAT",
+      "food_type_zh": "肉类",
+      "ingredient_category": "肉类",
+      "cook_values": {
+        "meat": 0.5
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": -10,
+        "health": 0
+      },
+      "perish_days": 6,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "击杀兔子/鸟/小动物；拆解小型尸体",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "has_penalty",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "smallmeat_cooked",
+      "name_zh": "熟小肉",
+      "name_en": "Cooked Morsel",
+      "kind": "ingredient",
+      "food_type": "MEAT",
+      "food_type_zh": "肉类",
+      "ingredient_category": "肉类",
+      "cook_values": {
+        "meat": 0.5,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 0,
+        "health": 1
+      },
+      "perish_days": 10,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把小肉放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "smallmeat_dried",
+      "name_zh": "小肉干",
+      "name_en": "Small Jerky",
+      "kind": "ingredient",
+      "food_type": "MEAT",
+      "food_type_zh": "肉类",
+      "ingredient_category": "肉类",
+      "cook_values": {
+        "meat": 0.5,
+        "dried": 1
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 10,
+        "health": 8
+      },
+      "perish_days": 20,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把小肉挂到晒肉架上晾干",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked",
+        "dried"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "dried",
+        "health_value",
+        "hunger_value",
+        "long_shelf",
+        "sanity_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "drumstick",
+      "name_zh": "鸟腿",
+      "name_en": "Drumstick",
+      "kind": "ingredient",
+      "food_type": "MEAT",
+      "food_type_zh": "肉类",
+      "ingredient_category": "肉类",
+      "cook_values": {
+        "meat": 0.5
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": -10,
+        "health": 0
+      },
+      "perish_days": 6,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "击杀火鸡、乌鸦等鸟类",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "has_penalty",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "drumstick_cooked",
+      "name_zh": "烤鸟腿",
+      "name_en": "Fried Drumstick",
+      "kind": "ingredient",
+      "food_type": "MEAT",
+      "food_type_zh": "肉类",
+      "ingredient_category": "肉类",
+      "cook_values": {
+        "meat": 0.5,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 0,
+        "health": 1
+      },
+      "perish_days": 10,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把鸟腿放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "froglegs",
+      "name_zh": "蛙腿",
+      "name_en": "Frog Legs",
+      "kind": "ingredient",
+      "food_type": "MEAT",
+      "food_type_zh": "肉类",
+      "ingredient_category": "肉类",
+      "cook_values": {
+        "meat": 0.5
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": -10,
+        "health": 0
+      },
+      "perish_days": 6,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "击杀青蛙、毒镖蛙",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "has_penalty",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "froglegs_cooked",
+      "name_zh": "熟蛙腿",
+      "name_en": "Cooked Frog Legs",
+      "kind": "ingredient",
+      "food_type": "MEAT",
+      "food_type_zh": "肉类",
+      "ingredient_category": "肉类",
+      "cook_values": {
+        "meat": 0.5,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 0,
+        "health": 1
+      },
+      "perish_days": 10,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把蛙腿放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "batwing",
+      "name_zh": "蝙蝠翅膀",
+      "name_en": "Batilisk Wing",
+      "kind": "ingredient",
+      "food_type": "MEAT",
+      "food_type_zh": "肉类",
+      "ingredient_category": "肉类",
+      "cook_values": {
+        "meat": 0.5
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": -10,
+        "health": 3
+      },
+      "perish_days": 6,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "击杀洞穴蝙蝠",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "has_penalty",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 2
+    },
+    {
+      "id": "batwing_cooked",
+      "name_zh": "熟蝙蝠翅膀",
+      "name_en": "Cooked Batilisk Wing",
+      "kind": "ingredient",
+      "food_type": "MEAT",
+      "food_type_zh": "肉类",
+      "ingredient_category": "肉类",
+      "cook_values": {
+        "meat": 0.5,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 18.75,
+        "sanity": 0,
+        "health": 8
+      },
+      "perish_days": 10,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把蝙蝠翅膀放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 2
+    },
+    {
+      "id": "batnose",
+      "name_zh": "蝙蝠鼻子",
+      "name_en": "Batnose",
+      "kind": "ingredient",
+      "food_type": "MEAT",
+      "food_type_zh": "肉类",
+      "ingredient_category": "肉类",
+      "cook_values": {
+        "meat": 0.5
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": -10,
+        "health": 3
+      },
+      "perish_days": 6,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "击杀洞穴蝙蝠（较稀有掉落）",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "has_penalty",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 2
+    },
+    {
+      "id": "batnose_cooked",
+      "name_zh": "熟蝙蝠鼻子",
+      "name_en": "Cooked Batnose",
+      "kind": "ingredient",
+      "food_type": "MEAT",
+      "food_type_zh": "肉类",
+      "ingredient_category": "肉类",
+      "cook_values": {
+        "meat": 0.5,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 18.75,
+        "sanity": 0,
+        "health": 8
+      },
+      "perish_days": 10,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把蝙蝠鼻子放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 2
+    },
+    {
+      "id": "plantmeat",
+      "name_zh": "树叶肉",
+      "name_en": "Leafy Meat",
+      "kind": "ingredient",
+      "food_type": "MEAT",
+      "food_type_zh": "肉类",
+      "ingredient_category": "肉类",
+      "cook_values": {
+        "meat": 1
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": -10,
+        "health": 0
+      },
+      "perish_days": 6,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "击杀草食性变异生物（如食人花/蕨类怪）后取得",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "has_penalty",
+        "hunger_value"
+      ],
+      "rarity": 2
+    },
+    {
+      "id": "plantmeat_cooked",
+      "name_zh": "熟树叶肉",
+      "name_en": "Cooked Leafy Meat",
+      "kind": "ingredient",
+      "food_type": "MEAT",
+      "food_type_zh": "肉类",
+      "ingredient_category": "肉类",
+      "cook_values": {
+        "meat": 1
+      },
+      "stats": {
+        "hunger": 18.75,
+        "sanity": 0,
+        "health": 1
+      },
+      "perish_days": 10,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把树叶肉放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 2
+    },
+    {
+      "id": "trunk_summer",
+      "name_zh": "象鼻",
+      "name_en": "Koalefant Trunk",
+      "kind": "ingredient",
+      "food_type": "MEAT",
+      "food_type_zh": "肉类",
+      "ingredient_category": "肉类",
+      "cook_values": {
+        "meat": 1
+      },
+      "stats": {
+        "hunger": 37.5,
+        "sanity": 0,
+        "health": 30
+      },
+      "perish_days": 6,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "击杀无尾象（夏季形态）后取得",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 3
+    },
+    {
+      "id": "trunk_winter",
+      "name_zh": "冬象鼻",
+      "name_en": "Winter Koalefant Trunk",
+      "kind": "ingredient",
+      "food_type": "MEAT",
+      "food_type_zh": "肉类",
+      "ingredient_category": "肉类",
+      "cook_values": {
+        "meat": 1
+      },
+      "stats": {
+        "hunger": 37.5,
+        "sanity": 0,
+        "health": 30
+      },
+      "perish_days": 6,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "击杀无尾象（冬季形态）后取得",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 3
+    },
+    {
+      "id": "trunk_cooked",
+      "name_zh": "烤象鼻",
+      "name_en": "Koalefant Trunk Steak",
+      "kind": "ingredient",
+      "food_type": "MEAT",
+      "food_type_zh": "肉类",
+      "ingredient_category": "肉类",
+      "cook_values": {
+        "meat": 1
+      },
+      "stats": {
+        "hunger": 75,
+        "sanity": 0,
+        "health": 40
+      },
+      "perish_days": 15,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把象鼻放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 3
+    },
+    {
+      "id": "wobster_sheller_land",
+      "name_zh": "龙虾",
+      "name_en": "Wobster",
+      "kind": "ingredient",
+      "food_type": "MEAT",
+      "food_type_zh": "肉类",
+      "ingredient_category": "鱼与海鲜",
+      "cook_values": {
+        "meat": 1.0,
+        "fish": 1.0
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 0,
+        "health": 1
+      },
+      "perish_days": 3,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "海钓或在礁石区捕捉",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "烹饪锅里按 1 肉 + 1 鱼 计算",
+      "effect_tags": [
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 3
+    },
+    {
+      "id": "fishmeat",
+      "name_zh": "鱼肉",
+      "name_en": "Fish",
+      "kind": "ingredient",
+      "food_type": "FISH",
+      "food_type_zh": "鱼类",
+      "ingredient_category": "鱼与海鲜",
+      "cook_values": {
+        "meat": 1,
+        "fish": 1
+      },
+      "stats": {
+        "hunger": 25,
+        "sanity": 0,
+        "health": 8
+      },
+      "perish_days": 3,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "海钓获得的大型海鱼剖取",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 2
+    },
+    {
+      "id": "fishmeat_cooked",
+      "name_zh": "熟鱼肉",
+      "name_en": "Cooked Fish",
+      "kind": "ingredient",
+      "food_type": "FISH",
+      "food_type_zh": "鱼类",
+      "ingredient_category": "鱼与海鲜",
+      "cook_values": {
+        "meat": 1,
+        "fish": 1,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 25,
+        "sanity": 0,
+        "health": 8
+      },
+      "perish_days": 6,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把鱼肉放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 2
+    },
+    {
+      "id": "fishmeat_small",
+      "name_zh": "小鱼肉",
+      "name_en": "Fish Morsel",
+      "kind": "ingredient",
+      "food_type": "FISH",
+      "food_type_zh": "鱼类",
+      "ingredient_category": "鱼与海鲜",
+      "cook_values": {
+        "meat": 0.5,
+        "fish": 0.5
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 0,
+        "health": 1
+      },
+      "perish_days": 3,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "海钓获得的小型海鱼剖取",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "fishmeat_small_cooked",
+      "name_zh": "熟小鱼肉",
+      "name_en": "Cooked Fish Morsel",
+      "kind": "ingredient",
+      "food_type": "FISH",
+      "food_type_zh": "鱼类",
+      "ingredient_category": "鱼与海鲜",
+      "cook_values": {
+        "meat": 0.5,
+        "fish": 0.5,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 0,
+        "health": 1
+      },
+      "perish_days": 6,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把小鱼肉放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "eel",
+      "name_zh": "鳗鱼",
+      "name_en": "Eel",
+      "kind": "ingredient",
+      "food_type": "FISH",
+      "food_type_zh": "鱼类",
+      "ingredient_category": "鱼与海鲜",
+      "cook_values": {
+        "meat": 0.5,
+        "fish": 1
+      },
+      "stats": {
+        "hunger": 9.375,
+        "sanity": 0,
+        "health": 3
+      },
+      "perish_days": 6,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "在洞穴池塘钓鱼获得",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 3
+    },
+    {
+      "id": "eel_cooked",
+      "name_zh": "熟鳗鱼",
+      "name_en": "Cooked Eel",
+      "kind": "ingredient",
+      "food_type": "FISH",
+      "food_type_zh": "鱼类",
+      "ingredient_category": "鱼与海鲜",
+      "cook_values": {
+        "meat": 0.5,
+        "fish": 1,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 0,
+        "health": 8
+      },
+      "perish_days": 10,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把鳗鱼放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 3
+    },
+    {
+      "id": "barnacle",
+      "name_zh": "藤壶",
+      "name_en": "Barnacle",
+      "kind": "ingredient",
+      "food_type": "MEAT",
+      "food_type_zh": "肉类",
+      "ingredient_category": "鱼与海鲜",
+      "cook_values": {
+        "meat": 0.25,
+        "fish": 0.25
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": -5,
+        "health": 0
+      },
+      "perish_days": 6,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "用铲子从藤壶礁石上采下",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "has_penalty",
+        "hunger_value"
+      ],
+      "rarity": 3
+    },
+    {
+      "id": "barnacle_cooked",
+      "name_zh": "熟藤壶",
+      "name_en": "Cooked Barnacle",
+      "kind": "ingredient",
+      "food_type": "MEAT",
+      "food_type_zh": "肉类",
+      "ingredient_category": "鱼与海鲜",
+      "cook_values": {
+        "meat": 0.25,
+        "fish": 0.25
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 0,
+        "health": 1
+      },
+      "perish_days": 15,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把藤壶放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 3
+    },
+    {
+      "id": "carrot",
+      "name_zh": "胡萝卜",
+      "name_en": "Carrot",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "蔬菜类",
+      "cook_values": {
+        "veggie": 1
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 0,
+        "health": 1
+      },
+      "perish_days": 10,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "地上采集、兔子洞挖掘、农场种植",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "carrot_cooked",
+      "name_zh": "烤胡萝卜",
+      "name_en": "Roasted Carrot",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "蔬菜类",
+      "cook_values": {
+        "veggie": 1,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 0,
+        "health": 3
+      },
+      "perish_days": 6,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把胡萝卜放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 3
+    },
+    {
+      "id": "corn",
+      "name_zh": "玉米",
+      "name_en": "Corn",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "蔬菜类",
+      "cook_values": {
+        "veggie": 1
+      },
+      "stats": {
+        "hunger": 25,
+        "sanity": 0,
+        "health": 3
+      },
+      "perish_days": 10,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "农场种植（种子），或用玉米种子培育",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "corn_cooked",
+      "name_zh": "爆米花",
+      "name_en": "Popcorn",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "蔬菜类",
+      "cook_values": {
+        "veggie": 1,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 0,
+        "health": 3
+      },
+      "perish_days": 15,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把玉米放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "pumpkin",
+      "name_zh": "南瓜",
+      "name_en": "Pumpkin",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "蔬菜类",
+      "cook_values": {
+        "veggie": 1
+      },
+      "stats": {
+        "hunger": 37.5,
+        "sanity": 0,
+        "health": 3
+      },
+      "perish_days": 10,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "农场种植；南瓜是体积较大的作物，堆叠上限较低",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "pumpkin_cooked",
+      "name_zh": "烤南瓜",
+      "name_en": "Hot Pumpkin",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "蔬菜类",
+      "cook_values": {
+        "veggie": 1,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 37.5,
+        "sanity": 0,
+        "health": 8
+      },
+      "perish_days": 6,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把南瓜放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "eggplant",
+      "name_zh": "茄子",
+      "name_en": "Eggplant",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "蔬菜类",
+      "cook_values": {
+        "veggie": 1
+      },
+      "stats": {
+        "hunger": 25,
+        "sanity": 0,
+        "health": 8
+      },
+      "perish_days": 10,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "农场种植",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "eggplant_cooked",
+      "name_zh": "烤茄子",
+      "name_en": "Braised Eggplant",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "蔬菜类",
+      "cook_values": {
+        "veggie": 1,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 25,
+        "sanity": 0,
+        "health": 20
+      },
+      "perish_days": 6,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把茄子放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "potato",
+      "name_zh": "土豆",
+      "name_en": "Potato",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "蔬菜类",
+      "cook_values": {
+        "veggie": 1
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": -5,
+        "health": -3
+      },
+      "perish_days": 10,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "农场种植",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "has_penalty",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "potato_cooked",
+      "name_zh": "烤土豆",
+      "name_en": "Roasted Potato",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "蔬菜类",
+      "cook_values": {
+        "veggie": 1,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 25,
+        "sanity": 0,
+        "health": 20
+      },
+      "perish_days": 6,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把土豆放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [
+        {
+          "character": "wolfgang",
+          "name_zh": "沃尔夫冈",
+          "multiplier": 1.6,
+          "bonus_hunger": 15
+        }
+      ],
+      "data_source": "scripts",
+      "notes": "沃尔夫冈最喜欢的食物",
+      "effect_tags": [
+        "cooked",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "tomato",
+      "name_zh": "番茄",
+      "name_en": "Toma Root",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "蔬菜类",
+      "cook_values": {
+        "veggie": 1
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 0,
+        "health": 3
+      },
+      "perish_days": 6,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "农场种植",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "tomato_cooked",
+      "name_zh": "烤番茄",
+      "name_en": "Roast Toma Root",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "蔬菜类",
+      "cook_values": {
+        "veggie": 1,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 0,
+        "health": 20
+      },
+      "perish_days": 10,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把番茄放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "asparagus",
+      "name_zh": "芦笋",
+      "name_en": "Asparagus",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "蔬菜类",
+      "cook_values": {
+        "veggie": 1
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 0,
+        "health": 3
+      },
+      "perish_days": 6,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "农场种植",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "asparagus_cooked",
+      "name_zh": "熟芦笋",
+      "name_en": "Cooked Asparagus",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "蔬菜类",
+      "cook_values": {
+        "veggie": 1,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 25,
+        "sanity": 0,
+        "health": 3
+      },
+      "perish_days": 3,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把芦笋放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "onion",
+      "name_zh": "洋葱",
+      "name_en": "Onion",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "蔬菜类",
+      "cook_values": {
+        "veggie": 1
+      },
+      "stats": {
+        "hunger": 9.375,
+        "sanity": -10,
+        "health": 0
+      },
+      "perish_days": 15,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "农场种植",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "has_penalty",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "onion_cooked",
+      "name_zh": "烤洋葱",
+      "name_en": "Roast Onion",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "蔬菜类",
+      "cook_values": {
+        "veggie": 1,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 9.375,
+        "sanity": -5,
+        "health": 1
+      },
+      "perish_days": 10,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把洋葱放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "has_penalty",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "garlic",
+      "name_zh": "大蒜",
+      "name_en": "Garlic",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "蔬菜类",
+      "cook_values": {
+        "veggie": 1
+      },
+      "stats": {
+        "hunger": 9.375,
+        "sanity": -10,
+        "health": 0
+      },
+      "perish_days": 15,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "农场种植",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "has_penalty",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "garlic_cooked",
+      "name_zh": "烤大蒜",
+      "name_en": "Roast Garlic",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "蔬菜类",
+      "cook_values": {
+        "veggie": 1,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 9.375,
+        "sanity": -5,
+        "health": 1
+      },
+      "perish_days": 10,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把大蒜放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "has_penalty",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "pepper",
+      "name_zh": "辣椒",
+      "name_en": "Pepper",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "蔬菜类",
+      "cook_values": {
+        "veggie": 1
+      },
+      "stats": {
+        "hunger": 9.375,
+        "sanity": -15,
+        "health": -20
+      },
+      "perish_days": 15,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "农场种植",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "生吃生命 -20，非常不建议直接食用",
+      "effect_tags": [
+        "has_penalty",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "pepper_cooked",
+      "name_zh": "烤辣椒",
+      "name_en": "Roasted Pepper",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "蔬菜类",
+      "cook_values": {
+        "veggie": 1,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 9.375,
+        "sanity": -10,
+        "health": -3
+      },
+      "perish_days": 15,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把辣椒放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "has_penalty",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "cactus_meat",
+      "name_zh": "仙人掌肉",
+      "name_en": "Cactus Flesh",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "蔬菜类",
+      "cook_values": {
+        "veggie": 1
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": -5,
+        "health": -3
+      },
+      "perish_days": 10,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "沙漠中采集仙人掌",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "has_penalty",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "cactus_meat_cooked",
+      "name_zh": "烤仙人掌肉",
+      "name_en": "Cooked Cactus Flesh",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "蔬菜类",
+      "cook_values": {
+        "veggie": 1,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 15,
+        "health": 1
+      },
+      "perish_days": 10,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把仙人掌肉放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "health_value",
+        "hunger_value",
+        "sanity_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "cactus_flower",
+      "name_zh": "仙人掌花",
+      "name_en": "Cactus Flower",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "蔬菜类",
+      "cook_values": {
+        "veggie": 0.5
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 5,
+        "health": 8
+      },
+      "perish_days": 10,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "仙人掌开花时采集",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "health_value",
+        "hunger_value",
+        "sanity_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "kelp",
+      "name_zh": "海带叶",
+      "name_en": "Kelp Frond",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "蔬菜类",
+      "cook_values": {
+        "veggie": 0.5
+      },
+      "stats": {
+        "hunger": 9.375,
+        "sanity": -10,
+        "health": -1
+      },
+      "perish_days": 10,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "在近岸海带丛采集",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "has_penalty",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "kelp_cooked",
+      "name_zh": "熟海带叶",
+      "name_en": "Cooked Kelp Frond",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "蔬菜类",
+      "cook_values": {
+        "veggie": 0.5,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 9.375,
+        "sanity": -5,
+        "health": 0
+      },
+      "perish_days": 10,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把海带叶放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "has_penalty",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "kelp_dried",
+      "name_zh": "干海带叶",
+      "name_en": "Dried Kelp Frond",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "蔬菜类",
+      "cook_values": {
+        "veggie": 0.5,
+        "dried": 1
+      },
+      "stats": {
+        "hunger": 9.375,
+        "sanity": 10,
+        "health": 1
+      },
+      "perish_days": 20,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把海带叶挂到晒肉架上晾干",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked",
+        "dried"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "dried",
+        "health_value",
+        "hunger_value",
+        "long_shelf",
+        "sanity_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "lichen",
+      "name_zh": "地衣",
+      "name_en": "Lichen",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "蔬菜类",
+      "cook_values": {
+        "veggie": 1
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": -5,
+        "health": 3
+      },
+      "perish_days": 2,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "洞穴中采集地衣",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "has_penalty",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "mandrake",
+      "name_zh": "曼德拉草",
+      "name_en": "Mandrake",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "蔬菜类",
+      "cook_values": {
+        "veggie": 1,
+        "magic": 1
+      },
+      "stats": {
+        "hunger": 75,
+        "sanity": 0,
+        "health": 60
+      },
+      "perish_days": null,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "在草地/森林中采集（稀有）",
+      "special_effects": [
+        "食用后强制入睡（白天/黄昏搬运时会跳起来尖叫）"
+      ],
+      "extra_tags": [
+        "sleep",
+        "magic"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "health_value",
+        "hunger_value",
+        "long_shelf",
+        "magic",
+        "sleep"
+      ],
+      "rarity": 4
+    },
+    {
+      "id": "mandrake_cooked",
+      "name_zh": "烤曼德拉草",
+      "name_en": "Cooked Mandrake",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "蔬菜类",
+      "cook_values": {
+        "veggie": 1,
+        "magic": 1,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 150,
+        "sanity": 0,
+        "health": 100
+      },
+      "perish_days": null,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把曼德拉草放到营火/火堆上烤",
+      "special_effects": [
+        "食用后强制入睡"
+      ],
+      "extra_tags": [
+        "sleep",
+        "magic",
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "health_value",
+        "hunger_value",
+        "long_shelf",
+        "magic",
+        "sleep"
+      ],
+      "rarity": 4
+    },
+    {
+      "id": "red_cap",
+      "name_zh": "红蘑菇",
+      "name_en": "Red Cap",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "菌类",
+      "cook_values": {
+        "veggie": 0.5
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 0,
+        "health": -20
+      },
+      "perish_days": 10,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "森林与洞穴中采集",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "has_penalty",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "red_cap_cooked",
+      "name_zh": "烤红蘑菇",
+      "name_en": "Cooked Red Cap",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "菌类",
+      "cook_values": {
+        "veggie": 0.5,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 0,
+        "sanity": -10,
+        "health": 1
+      },
+      "perish_days": 10,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把红蘑菇放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "has_penalty",
+        "health_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "green_cap",
+      "name_zh": "绿蘑菇",
+      "name_en": "Green Cap",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "菌类",
+      "cook_values": {
+        "veggie": 0.5
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": -50,
+        "health": 0
+      },
+      "perish_days": 10,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "森林与洞穴中采集",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "生吃理智 -50，是危险的生食材",
+      "effect_tags": [
+        "has_penalty",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "green_cap_cooked",
+      "name_zh": "烤绿蘑菇",
+      "name_en": "Cooked Green Cap",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "菌类",
+      "cook_values": {
+        "veggie": 0.5,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 0,
+        "sanity": 15,
+        "health": -1
+      },
+      "perish_days": 10,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把绿蘑菇放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "has_penalty",
+        "sanity_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "blue_cap",
+      "name_zh": "蓝蘑菇",
+      "name_en": "Blue Cap",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "菌类",
+      "cook_values": {
+        "veggie": 0.5
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": -15,
+        "health": 20
+      },
+      "perish_days": 10,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "森林与洞穴中采集",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "has_penalty",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "blue_cap_cooked",
+      "name_zh": "烤蓝蘑菇",
+      "name_en": "Cooked Blue Cap",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "菌类",
+      "cook_values": {
+        "veggie": 0.5,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 0,
+        "sanity": 10,
+        "health": -3
+      },
+      "perish_days": 10,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把蓝蘑菇放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "has_penalty",
+        "sanity_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "moon_cap",
+      "name_zh": "月亮蘑菇",
+      "name_en": "Moon Shroom",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "菌类",
+      "cook_values": {
+        "veggie": 0.5
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": -10,
+        "health": 0
+      },
+      "perish_days": 10,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "月岛上采集月亮蘑菇",
+      "special_effects": [
+        "生吃会进入困倦状态"
+      ],
+      "extra_tags": [
+        "sleep"
+      ],
+      "favorite_of": [],
+      "data_source": "wiki+est",
+      "notes": "",
+      "effect_tags": [
+        "has_penalty",
+        "hunger_value",
+        "sleep"
+      ],
+      "rarity": 3
+    },
+    {
+      "id": "moon_cap_cooked",
+      "name_zh": "烤月亮蘑菇",
+      "name_en": "Cooked Moon Shroom",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "菌类",
+      "cook_values": {
+        "veggie": 0.5,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 0,
+        "health": 0
+      },
+      "perish_days": 10,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把月亮蘑菇放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "wiki+est",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "hunger_value"
+      ],
+      "rarity": 3
+    },
+    {
+      "id": "berries",
+      "name_zh": "浆果",
+      "name_en": "Berries",
+      "kind": "ingredient",
+      "food_type": "FRUIT",
+      "food_type_zh": "水果类",
+      "ingredient_category": "水果类",
+      "cook_values": {
+        "fruit": 0.5
+      },
+      "stats": {
+        "hunger": 9.375,
+        "sanity": 0,
+        "health": 0
+      },
+      "perish_days": 6,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "采集浆果丛（可反复再生）",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "berries_cooked",
+      "name_zh": "烤浆果",
+      "name_en": "Roasted Berries",
+      "kind": "ingredient",
+      "food_type": "FRUIT",
+      "food_type_zh": "水果类",
+      "ingredient_category": "水果类",
+      "cook_values": {
+        "fruit": 0.5,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 0,
+        "health": 1
+      },
+      "perish_days": 3,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把浆果放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 3
+    },
+    {
+      "id": "berries_juicy",
+      "name_zh": "多汁浆果",
+      "name_en": "Juicy Berries",
+      "kind": "ingredient",
+      "food_type": "FRUIT",
+      "food_type_zh": "水果类",
+      "ingredient_category": "水果类",
+      "cook_values": {
+        "fruit": 0.5
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 0,
+        "health": 1
+      },
+      "perish_days": 2,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "采集嫁接过的多汁浆果丛",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "berries_juicy_cooked",
+      "name_zh": "烤多汁浆果",
+      "name_en": "Roasted Juicy Berries",
+      "kind": "ingredient",
+      "food_type": "FRUIT",
+      "food_type_zh": "水果类",
+      "ingredient_category": "水果类",
+      "cook_values": {
+        "fruit": 0.5,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 18.75,
+        "sanity": 0,
+        "health": 3
+      },
+      "perish_days": 1,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把多汁浆果放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 3
+    },
+    {
+      "id": "cave_banana",
+      "name_zh": "洞穴香蕉",
+      "name_en": "Cave Banana",
+      "kind": "ingredient",
+      "food_type": "FRUIT",
+      "food_type_zh": "水果类",
+      "ingredient_category": "水果类",
+      "cook_values": {
+        "fruit": 1
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 0,
+        "health": 1
+      },
+      "perish_days": 10,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "洞穴内香蕉树上采摘",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [
+        {
+          "character": "wonkey",
+          "name_zh": "温奇",
+          "multiplier": 2.2,
+          "bonus_hunger": 15
+        }
+      ],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 3
+    },
+    {
+      "id": "cave_banana_cooked",
+      "name_zh": "烤洞穴香蕉",
+      "name_en": "Cooked Cave Banana",
+      "kind": "ingredient",
+      "food_type": "FRUIT",
+      "food_type_zh": "水果类",
+      "ingredient_category": "水果类",
+      "cook_values": {
+        "fruit": 1,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 0,
+        "health": 3
+      },
+      "perish_days": 6,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把洞穴香蕉放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [
+        {
+          "character": "wormwood",
+          "name_zh": "沃姆伍德",
+          "multiplier": 2.2,
+          "bonus_hunger": 15
+        }
+      ],
+      "data_source": "scripts",
+      "notes": "沃姆伍德最喜欢的食物",
+      "effect_tags": [
+        "cooked",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 3
+    },
+    {
+      "id": "dragonfruit",
+      "name_zh": "火龙果",
+      "name_en": "Dragon Fruit",
+      "kind": "ingredient",
+      "food_type": "FRUIT",
+      "food_type_zh": "水果类",
+      "ingredient_category": "水果类",
+      "cook_values": {
+        "fruit": 1
+      },
+      "stats": {
+        "hunger": 9.375,
+        "sanity": 0,
+        "health": 3
+      },
+      "perish_days": 6,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "农场种植（稀有种子）",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 3
+    },
+    {
+      "id": "dragonfruit_cooked",
+      "name_zh": "烤火龙果",
+      "name_en": "Prepared Dragon Fruit",
+      "kind": "ingredient",
+      "food_type": "FRUIT",
+      "food_type_zh": "水果类",
+      "ingredient_category": "水果类",
+      "cook_values": {
+        "fruit": 1,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 0,
+        "health": 20
+      },
+      "perish_days": 3,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把火龙果放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 3
+    },
+    {
+      "id": "durian",
+      "name_zh": "榴莲",
+      "name_en": "Durian",
+      "kind": "ingredient",
+      "food_type": "FRUIT",
+      "food_type_zh": "水果类",
+      "ingredient_category": "水果类",
+      "cook_values": {
+        "fruit": 1,
+        "monster": 1
+      },
+      "stats": {
+        "hunger": 25,
+        "sanity": -5,
+        "health": -3
+      },
+      "perish_days": 10,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "农场种植（稀有种子）",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [
+        {
+          "character": "wurt",
+          "name_zh": "沃特",
+          "multiplier": 1.6,
+          "bonus_hunger": 15
+        }
+      ],
+      "data_source": "scripts",
+      "notes": "同时算水果与怪物食物；沃特最喜欢的食物",
+      "effect_tags": [
+        "has_penalty",
+        "hunger_value"
+      ],
+      "rarity": 3
+    },
+    {
+      "id": "durian_cooked",
+      "name_zh": "烤榴莲",
+      "name_en": "Extra Smelly Durian",
+      "kind": "ingredient",
+      "food_type": "FRUIT",
+      "food_type_zh": "水果类",
+      "ingredient_category": "水果类",
+      "cook_values": {
+        "fruit": 1,
+        "monster": 1,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 25,
+        "sanity": -5,
+        "health": 0
+      },
+      "perish_days": 6,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把榴莲放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "has_penalty",
+        "hunger_value"
+      ],
+      "rarity": 3
+    },
+    {
+      "id": "fig",
+      "name_zh": "无花果",
+      "name_en": "Fig",
+      "kind": "ingredient",
+      "food_type": "FRUIT",
+      "food_type_zh": "水果类",
+      "ingredient_category": "水果类",
+      "cook_values": {
+        "fruit": 0.5
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 0,
+        "health": 0
+      },
+      "perish_days": 6,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "月岛/洞穴的无花果树采摘",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "hunger_value"
+      ],
+      "rarity": 3
+    },
+    {
+      "id": "fig_cooked",
+      "name_zh": "烤无花果",
+      "name_en": "Cooked Fig",
+      "kind": "ingredient",
+      "food_type": "FRUIT",
+      "food_type_zh": "水果类",
+      "ingredient_category": "水果类",
+      "cook_values": {
+        "fruit": 0.5,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 18.75,
+        "sanity": 0,
+        "health": 1
+      },
+      "perish_days": 3,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把无花果放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 3
+    },
+    {
+      "id": "pomegranate",
+      "name_zh": "石榴",
+      "name_en": "Pomegranate",
+      "kind": "ingredient",
+      "food_type": "FRUIT",
+      "food_type_zh": "水果类",
+      "ingredient_category": "水果类",
+      "cook_values": {
+        "fruit": 1
+      },
+      "stats": {
+        "hunger": 9.375,
+        "sanity": 0,
+        "health": 3
+      },
+      "perish_days": 6,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "农场种植（稀有种子）",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [
+        {
+          "character": "wortox",
+          "name_zh": "沃拓克斯",
+          "multiplier": 2.6,
+          "bonus_hunger": 15
+        }
+      ],
+      "data_source": "scripts",
+      "notes": "沃拓克斯最喜欢的食物",
+      "effect_tags": [
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 3
+    },
+    {
+      "id": "pomegranate_cooked",
+      "name_zh": "切开的石榴",
+      "name_en": "Sliced Pomegranate",
+      "kind": "ingredient",
+      "food_type": "FRUIT",
+      "food_type_zh": "水果类",
+      "ingredient_category": "水果类",
+      "cook_values": {
+        "fruit": 1,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 0,
+        "health": 20
+      },
+      "perish_days": 3,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把石榴放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 3
+    },
+    {
+      "id": "watermelon",
+      "name_zh": "西瓜",
+      "name_en": "Watermelon",
+      "kind": "ingredient",
+      "food_type": "FRUIT",
+      "food_type_zh": "水果类",
+      "ingredient_category": "水果类",
+      "cook_values": {
+        "fruit": 1
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 5,
+        "health": 3
+      },
+      "perish_days": 6,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "农场种植",
+      "special_effects": [
+        "食用后体温 -40，持续 5 秒"
+      ],
+      "extra_tags": [
+        "cold"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cold",
+        "health_value",
+        "hunger_value",
+        "sanity_value"
+      ],
+      "rarity": 2
+    },
+    {
+      "id": "watermelon_cooked",
+      "name_zh": "烤西瓜",
+      "name_en": "Grilled Watermelon",
+      "kind": "ingredient",
+      "food_type": "FRUIT",
+      "food_type_zh": "水果类",
+      "ingredient_category": "水果类",
+      "cook_values": {
+        "fruit": 1,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 7.5,
+        "health": 1
+      },
+      "perish_days": 3,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把西瓜放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "health_value",
+        "hunger_value",
+        "sanity_value"
+      ],
+      "rarity": 2
+    },
+    {
+      "id": "wormlight",
+      "name_zh": "荧光浆果",
+      "name_en": "Glow Berry",
+      "kind": "ingredient",
+      "food_type": "FRUIT",
+      "food_type_zh": "水果类",
+      "ingredient_category": "水果类",
+      "cook_values": {
+        "fruit": 1
+      },
+      "stats": {
+        "hunger": 25,
+        "sanity": -10,
+        "health": 10
+      },
+      "perish_days": 10,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "洞穴深处或在月岛洞穴中采集",
+      "special_effects": [
+        "食用后身体发光 90 秒"
+      ],
+      "extra_tags": [
+        "light"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "has_penalty",
+        "health_value",
+        "hunger_value",
+        "light"
+      ],
+      "rarity": 3
+    },
+    {
+      "id": "wormlight_lesser",
+      "name_zh": "小型荧光浆果",
+      "name_en": "Lesser Glow Berry",
+      "kind": "ingredient",
+      "food_type": "FRUIT",
+      "food_type_zh": "水果类",
+      "ingredient_category": "水果类",
+      "cook_values": {
+        "fruit": 0.5
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": -5,
+        "health": 3
+      },
+      "perish_days": 10,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "由荧光浆果劣化获得",
+      "special_effects": [
+        "食用后身体发光（时间较短）"
+      ],
+      "extra_tags": [
+        "light"
+      ],
+      "favorite_of": [],
+      "data_source": "wiki+est",
+      "notes": "",
+      "effect_tags": [
+        "has_penalty",
+        "health_value",
+        "hunger_value",
+        "light"
+      ],
+      "rarity": 3
+    },
+    {
+      "id": "egg",
+      "name_zh": "蛋",
+      "name_en": "Egg",
+      "kind": "ingredient",
+      "food_type": "EGG",
+      "food_type_zh": "蛋类",
+      "ingredient_category": "蛋类",
+      "cook_values": {
+        "egg": 1
+      },
+      "stats": {
+        "hunger": 9.375,
+        "sanity": 0,
+        "health": 0
+      },
+      "perish_days": 10,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "把肉喂给鸟笼中的鸟（可无限获取）；或采集鸟窝",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "egg_cooked",
+      "name_zh": "熟蛋",
+      "name_en": "Cooked Egg",
+      "kind": "ingredient",
+      "food_type": "EGG",
+      "food_type_zh": "蛋类",
+      "ingredient_category": "蛋类",
+      "cook_values": {
+        "egg": 1,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 0,
+        "health": 0
+      },
+      "perish_days": 6,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把蛋放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "tallbirdegg",
+      "name_zh": "高鸟蛋",
+      "name_en": "Tallbird Egg",
+      "kind": "ingredient",
+      "food_type": "EGG",
+      "food_type_zh": "蛋类",
+      "ingredient_category": "蛋类",
+      "cook_values": {
+        "egg": 4
+      },
+      "stats": {
+        "hunger": 25,
+        "sanity": 0,
+        "health": 3
+      },
+      "perish_days": null,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": true,
+      "cook_tool": "营火",
+      "obtain": "偷取高鸟巢中的蛋（会被高鸟追赶）",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "health_value",
+        "hunger_value",
+        "long_shelf"
+      ],
+      "rarity": 3
+    },
+    {
+      "id": "tallbirdegg_cooked",
+      "name_zh": "煎高鸟蛋",
+      "name_en": "Fried Tallbird Egg",
+      "kind": "ingredient",
+      "food_type": "EGG",
+      "food_type_zh": "蛋类",
+      "ingredient_category": "蛋类",
+      "cook_values": {
+        "egg": 4,
+        "precook": 1
+      },
+      "stats": {
+        "hunger": 37.5,
+        "sanity": 0,
+        "health": 0
+      },
+      "perish_days": 6,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把高鸟蛋放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "hunger_value"
+      ],
+      "rarity": 3
+    },
+    {
+      "id": "honey",
+      "name_zh": "蜂蜜",
+      "name_en": "Honey",
+      "kind": "ingredient",
+      "food_type": "SWEETENER",
+      "food_type_zh": "甜味剂",
+      "ingredient_category": "甜味剂",
+      "cook_values": {
+        "sweetener": 1
+      },
+      "stats": {
+        "hunger": 9.375,
+        "sanity": 0,
+        "health": 3
+      },
+      "perish_days": 40,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "采集蜂巢/养蜂箱",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "health_value",
+        "hunger_value",
+        "long_shelf"
+      ],
+      "rarity": 2
+    },
+    {
+      "id": "honeycomb",
+      "name_zh": "蜂巢",
+      "name_en": "Honeycomb",
+      "kind": "ingredient",
+      "food_type": "SWEETENER",
+      "food_type_zh": "甜味剂",
+      "ingredient_category": "甜味剂",
+      "cook_values": {
+        "sweetener": 1
+      },
+      "stats": {
+        "hunger": 0,
+        "sanity": 0,
+        "health": 0
+      },
+      "perish_days": null,
+      "stack_limit": 40,
+      "edible_type": "不可食用",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "破坏蜂巢后取得，主要用于建造养蜂箱",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "long_shelf"
+      ],
+      "rarity": 2
+    },
+    {
+      "id": "royal_jelly",
+      "name_zh": "蜂王浆",
+      "name_en": "Royal Jelly",
+      "kind": "ingredient",
+      "food_type": "SWEETENER",
+      "food_type_zh": "甜味剂",
+      "ingredient_category": "甜味剂",
+      "cook_values": {
+        "sweetener": 3
+      },
+      "stats": {
+        "hunger": 9.375,
+        "sanity": 0,
+        "health": 3
+      },
+      "perish_days": 40,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "击杀蜂后获得",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "wiki+est",
+      "notes": "食物值等效 3 份甜味剂，是彩虹糖豆的唯一材料",
+      "effect_tags": [
+        "health_value",
+        "hunger_value",
+        "long_shelf"
+      ],
+      "rarity": 5
+    },
+    {
+      "id": "butter",
+      "name_zh": "黄油",
+      "name_en": "Butter",
+      "kind": "ingredient",
+      "food_type": "FAT",
+      "food_type_zh": "脂肪",
+      "ingredient_category": "脂肪",
+      "cook_values": {
+        "fat": 1,
+        "dairy": 1
+      },
+      "stats": {
+        "hunger": 25,
+        "sanity": 0,
+        "health": 40
+      },
+      "perish_days": 40,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "击杀蝴蝶时有小概率掉落（也可由格罗姆黏液兑换）",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "同时算脂肪与乳制品",
+      "effect_tags": [
+        "health_value",
+        "hunger_value",
+        "long_shelf"
+      ],
+      "rarity": 3
+    },
+    {
+      "id": "goatmilk",
+      "name_zh": "电羊奶",
+      "name_en": "Electric Milk",
+      "kind": "ingredient",
+      "food_type": "DAIRY",
+      "food_type_zh": "乳制品",
+      "ingredient_category": "乳制品",
+      "cook_values": {
+        "dairy": 1
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 5,
+        "health": 3
+      },
+      "perish_days": 6,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "给闪电山羊挤奶（需要山羊被闪电击中后）",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "health_value",
+        "hunger_value",
+        "sanity_value"
+      ],
+      "rarity": 2
+    },
+    {
+      "id": "ice",
+      "name_zh": "冰",
+      "name_en": "Ice",
+      "kind": "ingredient",
+      "food_type": "GENERIC",
+      "food_type_zh": "通用",
+      "ingredient_category": "其他",
+      "cook_values": {
+        "frozen": 1
+      },
+      "stats": {
+        "hunger": 2.3,
+        "sanity": 0,
+        "health": 0.5
+      },
+      "perish_days": 3,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "冬季/冰洞中采集；靠近火源会迅速融化",
+      "special_effects": [
+        "食用后体温 -40，持续 7.5 秒"
+      ],
+      "extra_tags": [
+        "cold",
+        "frozen"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cold",
+        "frozen",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 2
+    },
+    {
+      "id": "butterflywings",
+      "name_zh": "蝴蝶翅膀",
+      "name_en": "Butterfly Wings",
+      "kind": "ingredient",
+      "food_type": "DECORATION",
+      "food_type_zh": "装饰",
+      "ingredient_category": "装饰",
+      "cook_values": {
+        "decoration": 2
+      },
+      "stats": {
+        "hunger": 9.375,
+        "sanity": 0,
+        "health": 8
+      },
+      "perish_days": 6,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "捕捉蝴蝶后取得",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "烹饪锅里算 2 份「装饰」，是黄油松饼的关键材料",
+      "effect_tags": [
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "moonbutterflywings",
+      "name_zh": "月蛾翅膀",
+      "name_en": "Moon Moth Wings",
+      "kind": "ingredient",
+      "food_type": "DECORATION",
+      "food_type_zh": "装饰",
+      "ingredient_category": "装饰",
+      "cook_values": {
+        "decoration": 2
+      },
+      "stats": {
+        "hunger": 9.375,
+        "sanity": 0,
+        "health": 8
+      },
+      "perish_days": 6,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "月岛上捕捉月蛾后取得",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "wiki+est",
+      "notes": "",
+      "effect_tags": [
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 3
+    },
+    {
+      "id": "forgetmelots",
+      "name_zh": "勿忘我",
+      "name_en": "Forget-Me-Lots",
+      "kind": "ingredient",
+      "food_type": "DECORATION",
+      "food_type_zh": "装饰",
+      "ingredient_category": "装饰",
+      "cook_values": {
+        "decoration": 1
+      },
+      "stats": {
+        "hunger": 0,
+        "sanity": 0,
+        "health": 0
+      },
+      "perish_days": null,
+      "stack_limit": 40,
+      "edible_type": "不可食用",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "在基地种植的花圃中采集（也可作为餐点装饰）",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "long_shelf"
+      ],
+      "rarity": 2
+    },
+    {
+      "id": "refined_dust",
+      "name_zh": "收集的尘埃",
+      "name_en": "Collected Dust",
+      "kind": "ingredient",
+      "food_type": "DECORATION",
+      "food_type_zh": "装饰",
+      "ingredient_category": "装饰",
+      "cook_values": {
+        "decoration": 2
+      },
+      "stats": {
+        "hunger": 0,
+        "sanity": 0,
+        "health": 0
+      },
+      "perish_days": null,
+      "stack_limit": 40,
+      "edible_type": "不可食用",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "击杀尘蛾/清理灰尘堆后获得",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "烹饪产物为「琥珀蜜」",
+      "effect_tags": [
+        "long_shelf"
+      ],
+      "rarity": 3
+    },
+    {
+      "id": "twigs",
+      "name_zh": "树枝",
+      "name_en": "Twigs",
+      "kind": "ingredient",
+      "food_type": "INEDIBLE",
+      "food_type_zh": "不可食用",
+      "ingredient_category": "其他",
+      "cook_values": {
+        "inedible": 1
+      },
+      "stats": {
+        "hunger": 0,
+        "sanity": 0,
+        "health": 0
+      },
+      "perish_days": null,
+      "stack_limit": 40,
+      "edible_type": "不可食用",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "采集树苗丛；也可由浣熊/挖掘取得",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "不能直接吃，但可放进烹饪锅当「不可食用」填充物",
+      "effect_tags": [
+        "long_shelf"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "nightmarefuel",
+      "name_zh": "梦魇燃料",
+      "name_en": "Nightmare Fuel",
+      "kind": "ingredient",
+      "food_type": "MAGIC",
+      "food_type_zh": "魔法",
+      "ingredient_category": "魔法",
+      "cook_values": {
+        "inedible": 1,
+        "magic": 1
+      },
+      "stats": {
+        "hunger": 0,
+        "sanity": 0,
+        "health": 0
+      },
+      "perish_days": null,
+      "stack_limit": 40,
+      "edible_type": "不可食用",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "击杀影怪/在梦魇裂隙处采集",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "long_shelf"
+      ],
+      "rarity": 2
+    },
+    {
+      "id": "boneshard",
+      "name_zh": "骨头碎片",
+      "name_en": "Bone Shards",
+      "kind": "ingredient",
+      "food_type": "INEDIBLE",
+      "food_type_zh": "不可食用",
+      "ingredient_category": "其他",
+      "cook_values": {
+        "inedible": 1
+      },
+      "stats": {
+        "hunger": 0,
+        "sanity": 0,
+        "health": 0
+      },
+      "perish_days": null,
+      "stack_limit": 40,
+      "edible_type": "不可食用",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "用锤子敲碎骨头堆/骸骨",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "long_shelf"
+      ],
+      "rarity": 2
+    },
+    {
+      "id": "lightninggoathorn",
+      "name_zh": "闪电羊角",
+      "name_en": "Volt Goat Horn",
+      "kind": "ingredient",
+      "food_type": "INEDIBLE",
+      "food_type_zh": "不可食用",
+      "ingredient_category": "魔法",
+      "cook_values": {
+        "inedible": 1
+      },
+      "stats": {
+        "hunger": 0,
+        "sanity": 0,
+        "health": 0
+      },
+      "perish_days": null,
+      "stack_limit": 20,
+      "edible_type": "不可食用",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "击杀闪电山羊后掉落",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "烹饪锅里算 1 份不可食用，是电羊羊羹的关键材料",
+      "effect_tags": [
+        "long_shelf"
+      ],
+      "rarity": 4
+    },
+    {
+      "id": "seeds",
+      "name_zh": "种子",
+      "name_en": "Seeds",
+      "kind": "ingredient",
+      "food_type": "SEED",
+      "food_type_zh": "种子",
+      "ingredient_category": "其他",
+      "cook_values": {},
+      "stats": {
+        "hunger": 4.6875,
+        "sanity": 0,
+        "health": 0
+      },
+      "perish_days": 40,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "喂鸟/采集野草/破坏鸟窝",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "种子不参与烹饪锅配方数值",
+      "effect_tags": [
+        "hunger_value",
+        "long_shelf"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "acorn",
+      "name_zh": "桦栗果",
+      "name_en": "Birchnut",
+      "kind": "ingredient",
+      "food_type": "SEED",
+      "food_type_zh": "种子",
+      "ingredient_category": "其他",
+      "cook_values": {
+        "seed": 1
+      },
+      "stats": {
+        "hunger": 0,
+        "sanity": 0,
+        "health": 0
+      },
+      "perish_days": null,
+      "stack_limit": 40,
+      "edible_type": "不可食用",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "砍伐桦栗树后掉落",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "long_shelf"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "acorn_cooked",
+      "name_zh": "烤桦栗果",
+      "name_en": "Roasted Birchnut",
+      "kind": "ingredient",
+      "food_type": "SEED",
+      "food_type_zh": "种子",
+      "ingredient_category": "其他",
+      "cook_values": {
+        "seed": 1
+      },
+      "stats": {
+        "hunger": 9.375,
+        "sanity": 0,
+        "health": 1
+      },
+      "perish_days": 6,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把桦栗果放到营火/火堆上烤",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked"
+      ],
+      "favorite_of": [],
+      "data_source": "scripts",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 1
+    },
+    {
+      "id": "mole",
+      "name_zh": "鼹鼠",
+      "name_en": "Moleworm",
+      "kind": "ingredient",
+      "food_type": "MEAT",
+      "food_type_zh": "肉类",
+      "ingredient_category": "肉类",
+      "cook_values": {
+        "meat": 0.5
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 0,
+        "health": 0
+      },
+      "perish_days": null,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "用锤子敲击鼹鼠丘捕获",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "wiki+est",
+      "notes": "原为小动物，烹饪锅按 0.5 肉计算",
+      "effect_tags": [
+        "hunger_value",
+        "long_shelf"
+      ],
+      "rarity": 2
+    },
+    {
+      "id": "rock_avocado_fruit_ripe",
+      "name_zh": "熟石果",
+      "name_en": "Ripe Stone Fruit",
+      "kind": "ingredient",
+      "food_type": "VEGGIE",
+      "food_type_zh": "蔬菜类",
+      "ingredient_category": "蔬菜类",
+      "cook_values": {
+        "veggie": 1
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": 0,
+        "health": 1
+      },
+      "perish_days": 6,
+      "stack_limit": 20,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把石果放到普通火堆上烤熟",
+      "special_effects": [],
+      "extra_tags": [],
+      "favorite_of": [],
+      "data_source": "wiki+est",
+      "notes": "",
+      "effect_tags": [
+        "health_value",
+        "hunger_value"
+      ],
+      "rarity": 2
+    },
+    {
+      "id": "glowberry_dried",
+      "name_zh": "干荧光浆果",
+      "name_en": "Dried Glow Berry",
+      "kind": "ingredient",
+      "food_type": "FRUIT",
+      "food_type_zh": "水果类",
+      "ingredient_category": "水果类",
+      "cook_values": {
+        "fruit": 0.5
+      },
+      "stats": {
+        "hunger": 12.5,
+        "sanity": -5,
+        "health": 3
+      },
+      "perish_days": 20,
+      "stack_limit": 40,
+      "edible_type": "生食",
+      "cookable_on_fire": false,
+      "cook_tool": null,
+      "obtain": "把荧光浆果挂到晒肉架上晾干",
+      "special_effects": [],
+      "extra_tags": [
+        "cooked",
+        "dried"
+      ],
+      "favorite_of": [],
+      "data_source": "wiki+est",
+      "notes": "",
+      "effect_tags": [
+        "cooked",
+        "dried",
+        "has_penalty",
+        "health_value",
+        "hunger_value",
+        "long_shelf"
+      ],
+      "rarity": 3
+    }
+  ]
+}

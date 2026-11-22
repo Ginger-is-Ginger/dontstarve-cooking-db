@@ -1,0 +1,143 @@
+{
+  "_readme": "这是录入模板。把 ``_examples`` 里的示例复制到 ingredients / dishes 数组里，改成你要新增的条目，然后运行：\n  python tools/import_entries.py 本文件.json          # 先校验\n  python tools/import_entries.py 本文件.json --apply  # 确认无误后写入\n字段含义见 docs/录入条目指南.md；数组留空表示这一类不新增。",
+  "_字段说明": {
+    "ingredients[]": {
+      "id": "代码英文 id（= 游戏 prefab 名），小写字母开头，唯一",
+      "name_zh": "中文名（必填）",
+      "name_en": "英文名（必填）",
+      "food_type": "食物类型，取值：MEAT / FISH / VEGGIE / FRUIT / EGG / DAIRY / SWEETENER / FAT / MONSTER / DECORATION / MAGIC / INEDIBLE / GOODIES / GENERIC / ROUGHAGE / ELEMENTAL / BERRY / SEED",
+      "ingredient_category": "食材分类，如 肉类 / 蔬菜类 / 菌类 / 其他",
+      "stats": {
+        "hunger": "饱食度",
+        "sanity": "理智",
+        "health": "生命"
+      },
+      "perish_days": "保质期（天）；写 null 表示永不腐烂",
+      "stack_limit": "堆叠上限，默认 40",
+      "edible_type": "生食 / 烹饪后食用 / 不可食用 / 料理",
+      "cook_values": "烹饪锅食物值，如 {\"meat\": 1.0}；不参与锅配方就写 {}",
+      "obtain": "获取方式（必填，一句话即可）",
+      "cook_tool": "可否上火烤：写 \"营火\" 或 null",
+      "special_effects": [
+        "特殊食用效果，一条一句"
+      ],
+      "extra_tags": [
+        "附加标签，如 cooked / dried / long_shelf"
+      ],
+      "rarity": "获取难度 1~5，省略则自动按 3",
+      "aliases": [
+        "别名，便于检索，如 西红柿"
+      ],
+      "notes": "备注"
+    },
+    "dishes[]": {
+      "id": "代码英文 id（= 游戏 prefab 名）",
+      "name_zh": "中文名（必填）",
+      "name_en": "英文名（必填）",
+      "food_type": "食物类型，取值：MEAT / FISH / VEGGIE / FRUIT / EGG / DAIRY / SWEETENER / FAT / MONSTER / DECORATION / MAGIC / INEDIBLE / GOODIES / GENERIC / ROUGHAGE / ELEMENTAL / BERRY / SEED",
+      "secondary_food_type": "次要类型，如 MONSTER；没有写 null",
+      "stats": {
+        "hunger": "饱食度",
+        "sanity": "理智",
+        "health": "生命"
+      },
+      "perish_days": "保质期（天）；null 表示永不腐烂",
+      "stack_limit": "堆叠上限，默认 40",
+      "cook_station": "crockpot（烹饪锅）或 portablecookpot（沃利便携锅）",
+      "cook_time_seconds": "烹饪时间（秒），游戏里是 cooktime×20",
+      "priority": "配方优先级，数字越大越优先",
+      "test": "★ 必填：游戏原始 Lua 判定式，如 tags.meat and not tags.inedible",
+      "recipe_hint": "给玩家看的一句配方速记",
+      "temperature": "hot / cold / null（升温或降温）",
+      "temperature_duration": "温标持续秒数",
+      "special_effects": [
+        "特殊效果描述"
+      ],
+      "extra_tags": [
+        "附加标签"
+      ],
+      "aliases": [
+        "别名"
+      ],
+      "notes": "备注"
+    },
+    "characters[]": {
+      "id": "角色 id，如 wilson",
+      "name_zh": "中文名",
+      "name_en": "英文名",
+      "favorite_food": "最喜欢的食物的 id（会自动算亲和倍率）",
+      "diet_rules": [
+        "可选，引用已有规则 id，如 meat_only / no_meat"
+      ],
+      "notes": "备注"
+    },
+    "aliases": "额外的中文别名映射，如 {\"西红柿\": \"tomato\"}"
+  },
+  "meta": {
+    "title": "2026-02 更新（示例标题，会用作保存的文件名）",
+    "source": "官方更新公告链接",
+    "note": "本次新增了什么"
+  },
+  "ingredients": [],
+  "dishes": [],
+  "characters": [],
+  "aliases": {},
+  "_examples": {
+    "ingredients": [
+      {
+        "id": "example_berry",
+        "name_zh": "示例浆果",
+        "name_en": "Example Berry",
+        "food_type": "FRUIT",
+        "ingredient_category": "水果类",
+        "stats": {
+          "hunger": 12.5,
+          "sanity": 0,
+          "health": 3
+        },
+        "perish_days": 6,
+        "stack_limit": 40,
+        "edible_type": "生食",
+        "cook_values": {
+          "fruit": 0.5
+        },
+        "obtain": "采集示例浆果丛",
+        "cook_tool": "营火",
+        "special_effects": [],
+        "extra_tags": [],
+        "rarity": 2,
+        "aliases": [
+          "示例莓"
+        ],
+        "notes": "这是一条示例，请删除或改写后使用"
+      }
+    ],
+    "dishes": [
+      {
+        "id": "example_soup",
+        "name_zh": "示例浓汤",
+        "name_en": "Example Soup",
+        "food_type": "MEAT",
+        "secondary_food_type": null,
+        "stats": {
+          "hunger": 62.5,
+          "sanity": 5,
+          "health": 20
+        },
+        "perish_days": 10,
+        "stack_limit": 40,
+        "cook_station": "crockpot",
+        "cook_time_seconds": 20,
+        "priority": 10,
+        "test": "tags.meat and tags.meat >= 1 and not tags.inedible",
+        "recipe_hint": "肉 ≥1，且不含不可食用",
+        "temperature": null,
+        "temperature_duration": 0,
+        "special_effects": [],
+        "extra_tags": [],
+        "aliases": [],
+        "notes": "这是一条示例，请删除或改写后使用"
+      }
+    ]
+  }
+}

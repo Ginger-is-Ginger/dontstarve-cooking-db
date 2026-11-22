@@ -1,0 +1,448 @@
+{
+ "pomegranate": {
+  "fruit": 1
+ },
+ "pomegranate_cooked": {
+  "fruit": 1,
+  "precook": 1
+ },
+ "dragonfruit": {
+  "fruit": 1
+ },
+ "dragonfruit_cooked": {
+  "fruit": 1,
+  "precook": 1
+ },
+ "cave_banana": {
+  "fruit": 1
+ },
+ "cave_banana_cooked": {
+  "fruit": 1,
+  "precook": 1
+ },
+ "wormlight": {
+  "fruit": 1
+ },
+ "wormlight_lesser": {
+  "fruit": 0.5
+ },
+ "berries": {
+  "fruit": 0.5
+ },
+ "berries_cooked": {
+  "fruit": 0.5,
+  "precook": 1
+ },
+ "berries_juicy": {
+  "fruit": 0.5
+ },
+ "berries_juicy_cooked": {
+  "fruit": 0.5,
+  "precook": 1
+ },
+ "fig": {
+  "fruit": 0.5
+ },
+ "fig_cooked": {
+  "fruit": 0.5,
+  "precook": 1
+ },
+ "durian": {
+  "fruit": 1,
+  "monster": 1
+ },
+ "durian_cooked": {
+  "fruit": 1,
+  "monster": 1,
+  "precook": 1
+ },
+ "honey": {
+  "sweetener": 1
+ },
+ "honey_cooked": {
+  "sweetener": 1,
+  "precook": 1
+ },
+ "honeycomb": {
+  "sweetener": 1
+ },
+ "honeycomb_cooked": {
+  "sweetener": 1,
+  "precook": 1
+ },
+ "royal_jelly": {
+  "sweetener": 3
+ },
+ "royal_jelly_cooked": {
+  "sweetener": 3,
+  "precook": 1
+ },
+ "carrot": {
+  "veggie": 1
+ },
+ "carrot_cooked": {
+  "veggie": 1,
+  "precook": 1
+ },
+ "corn": {
+  "veggie": 1
+ },
+ "corn_cooked": {
+  "veggie": 1,
+  "precook": 1
+ },
+ "pumpkin": {
+  "veggie": 1
+ },
+ "pumpkin_cooked": {
+  "veggie": 1,
+  "precook": 1
+ },
+ "eggplant": {
+  "veggie": 1
+ },
+ "eggplant_cooked": {
+  "veggie": 1,
+  "precook": 1
+ },
+ "cutlichen": {
+  "veggie": 1
+ },
+ "cutlichen_cooked": {
+  "veggie": 1,
+  "precook": 1
+ },
+ "asparagus": {
+  "veggie": 1
+ },
+ "asparagus_cooked": {
+  "veggie": 1,
+  "precook": 1
+ },
+ "onion": {
+  "veggie": 1
+ },
+ "onion_cooked": {
+  "veggie": 1,
+  "precook": 1
+ },
+ "garlic": {
+  "veggie": 1
+ },
+ "garlic_cooked": {
+  "veggie": 1,
+  "precook": 1
+ },
+ "tomato": {
+  "veggie": 1
+ },
+ "tomato_cooked": {
+  "veggie": 1,
+  "precook": 1
+ },
+ "potato": {
+  "veggie": 1
+ },
+ "potato_cooked": {
+  "veggie": 1,
+  "precook": 1
+ },
+ "pepper": {
+  "veggie": 1
+ },
+ "pepper_cooked": {
+  "veggie": 1,
+  "precook": 1
+ },
+ "red_cap": {
+  "veggie": 0.5
+ },
+ "red_cap_cooked": {
+  "veggie": 0.5,
+  "precook": 1
+ },
+ "green_cap": {
+  "veggie": 0.5
+ },
+ "green_cap_cooked": {
+  "veggie": 0.5,
+  "precook": 1
+ },
+ "blue_cap": {
+  "veggie": 0.5
+ },
+ "blue_cap_cooked": {
+  "veggie": 0.5,
+  "precook": 1
+ },
+ "moon_cap": {
+  "veggie": 0.5
+ },
+ "moon_cap_cooked": {
+  "veggie": 0.5,
+  "precook": 1
+ },
+ "meat": {
+  "meat": 1
+ },
+ "meat_cooked": {
+  "meat": 1,
+  "precook": 1
+ },
+ "meat_dried": {
+  "meat": 1,
+  "dried": 1
+ },
+ "monstermeat": {
+  "meat": 1,
+  "monster": 1
+ },
+ "monstermeat_cooked": {
+  "meat": 1,
+  "monster": 1,
+  "precook": 1
+ },
+ "monstermeat_dried": {
+  "meat": 1,
+  "monster": 1,
+  "dried": 1
+ },
+ "froglegs": {
+  "meat": 0.5
+ },
+ "froglegs_cooked": {
+  "meat": 0.5,
+  "precook": 1
+ },
+ "drumstick": {
+  "meat": 0.5
+ },
+ "drumstick_cooked": {
+  "meat": 0.5,
+  "precook": 1
+ },
+ "batwing": {
+  "meat": 0.5
+ },
+ "batwing_cooked": {
+  "meat": 0.5,
+  "precook": 1
+ },
+ "smallmeat": {
+  "meat": 0.5
+ },
+ "smallmeat_cooked": {
+  "meat": 0.5,
+  "precook": 1
+ },
+ "smallmeat_dried": {
+  "meat": 0.5,
+  "dried": 1
+ },
+ "batnose": {
+  "meat": 0.5
+ },
+ "batnose_cooked": {
+  "meat": 0.5,
+  "precook": 1
+ },
+ "batnose_dried": {
+  "meat": 0.5,
+  "dried": 1
+ },
+ "eel": {
+  "meat": 0.5,
+  "fish": 1
+ },
+ "eel_cooked": {
+  "meat": 0.5,
+  "fish": 1,
+  "precook": 1
+ },
+ "fish": {
+  "meat": 1,
+  "fish": 1
+ },
+ "fish_cooked": {
+  "meat": 1,
+  "fish": 1,
+  "precook": 1
+ },
+ "pondeel": {
+  "meat": 0.5,
+  "fish": 1
+ },
+ "pondeel_cooked": {
+  "meat": 0.5,
+  "fish": 1,
+  "precook": 1
+ },
+ "pondfish": {
+  "meat": 0.5,
+  "fish": 0.5
+ },
+ "fishmeat_small": {
+  "meat": 0.5,
+  "fish": 0.5
+ },
+ "fishmeat_small_cooked": {
+  "meat": 0.5,
+  "fish": 0.5,
+  "precook": 1
+ },
+ "fishmeat": {
+  "meat": 1,
+  "fish": 1
+ },
+ "fishmeat_cooked": {
+  "meat": 1,
+  "fish": 1,
+  "precook": 1
+ },
+ "kelp": {
+  "veggie": 0.5
+ },
+ "kelp_cooked": {
+  "veggie": 0.5,
+  "precook": 1
+ },
+ "kelp_dried": {
+  "veggie": 0.5,
+  "dried": 1
+ },
+ "mandrake": {
+  "veggie": 1,
+  "magic": 1
+ },
+ "mandrake_cooked": {
+  "veggie": 1,
+  "magic": 1,
+  "precook": 1
+ },
+ "egg": {
+  "egg": 1
+ },
+ "egg_cooked": {
+  "egg": 1,
+  "precook": 1
+ },
+ "tallbirdegg": {
+  "egg": 4
+ },
+ "tallbirdegg_cooked": {
+  "egg": 4,
+  "precook": 1
+ },
+ "bird_egg": {
+  "egg": 1
+ },
+ "bird_egg_cooked": {
+  "egg": 1,
+  "precook": 1
+ },
+ "butterflywings": {
+  "decoration": 2
+ },
+ "moonbutterflywings": {
+  "decoration": 2
+ },
+ "butter": {
+  "fat": 1,
+  "dairy": 1
+ },
+ "twigs": {
+  "inedible": 1
+ },
+ "lightninggoathorn": {
+  "inedible": 1
+ },
+ "ice": {
+  "frozen": 1
+ },
+ "mole": {
+  "meat": 0.5
+ },
+ "cactus_meat": {
+  "veggie": 1
+ },
+ "cactus_meat_cooked": {
+  "veggie": 1,
+  "precook": 1
+ },
+ "rock_avocado_fruit_ripe": {
+  "veggie": 1
+ },
+ "rock_avocado_fruit_ripe_cooked": {
+  "veggie": 1,
+  "precook": 1
+ },
+ "watermelon": {
+  "fruit": 1
+ },
+ "watermelon_cooked": {
+  "fruit": 1,
+  "precook": 1
+ },
+ "cactus_flower": {
+  "veggie": 0.5
+ },
+ "acorn": {
+  "seed": 1
+ },
+ "acorn_cooked": {
+  "seed": 1
+ },
+ "goatmilk": {
+  "dairy": 1
+ },
+ "milkywhites": {
+  "dairy": 1
+ },
+ "nightmarefuel": {
+  "inedible": 1,
+  "magic": 1
+ },
+ "boneshard": {
+  "inedible": 1
+ },
+ "wobster_sheller_land": {
+  "meat": 1.0,
+  "fish": 1.0
+ },
+ "barnacle": {
+  "meat": 0.25,
+  "fish": 0.25
+ },
+ "barnacle_cooked": {
+  "meat": 0.25,
+  "fish": 0.25
+ },
+ "plantmeat": {
+  "meat": 1
+ },
+ "plantmeat_cooked": {
+  "meat": 1
+ },
+ "refined_dust": {
+  "decoration": 2
+ },
+ "forgetmelots": {
+  "decoration": 1
+ },
+ "trunk_summer": {
+  "meat": 1
+ },
+ "trunk_winter": {
+  "meat": 1
+ },
+ "trunk_cooked": {
+  "meat": 1
+ },
+ "ancientfruit_nightvision": {
+  "fruit": 1
+ },
+ "ancientfruit_nightvision_cooked": {
+  "fruit": 1,
+  "precook": 1
+ }
+}

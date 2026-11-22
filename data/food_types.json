@@ -1,0 +1,149 @@
+{
+  "note": "《饥荒：联机版》的食物类型共 12 种核心类别（前 12 项），是烹饪锅配方判定的分类基础；另有若干扩展类别用于描述无法直接下锅的食物。",
+  "core": [
+    {
+      "id": "MEAT",
+      "name_zh": "肉类",
+      "used_in_cooking_pot": true
+    },
+    {
+      "id": "FISH",
+      "name_zh": "鱼类",
+      "used_in_cooking_pot": true
+    },
+    {
+      "id": "VEGGIE",
+      "name_zh": "蔬菜类",
+      "used_in_cooking_pot": true
+    },
+    {
+      "id": "FRUIT",
+      "name_zh": "水果类",
+      "used_in_cooking_pot": true
+    },
+    {
+      "id": "EGG",
+      "name_zh": "蛋类",
+      "used_in_cooking_pot": true
+    },
+    {
+      "id": "DAIRY",
+      "name_zh": "乳制品",
+      "used_in_cooking_pot": true
+    },
+    {
+      "id": "SWEETENER",
+      "name_zh": "甜味剂",
+      "used_in_cooking_pot": true
+    },
+    {
+      "id": "FAT",
+      "name_zh": "脂肪",
+      "used_in_cooking_pot": true
+    },
+    {
+      "id": "MONSTER",
+      "name_zh": "怪物食物",
+      "used_in_cooking_pot": true
+    },
+    {
+      "id": "DECORATION",
+      "name_zh": "装饰",
+      "used_in_cooking_pot": true
+    },
+    {
+      "id": "MAGIC",
+      "name_zh": "魔法",
+      "used_in_cooking_pot": true
+    },
+    {
+      "id": "INEDIBLE",
+      "name_zh": "不可食用",
+      "used_in_cooking_pot": true
+    }
+  ],
+  "extended": [
+    {
+      "id": "GOODIES",
+      "name_zh": "甜点"
+    },
+    {
+      "id": "GENERIC",
+      "name_zh": "通用"
+    },
+    {
+      "id": "ROUGHAGE",
+      "name_zh": "粗饲料"
+    },
+    {
+      "id": "ELEMENTAL",
+      "name_zh": "元素"
+    },
+    {
+      "id": "BERRY",
+      "name_zh": "浆果"
+    },
+    {
+      "id": "SEED",
+      "name_zh": "种子"
+    }
+  ],
+  "cooking_tags": [
+    {
+      "id": "meat",
+      "name_zh": "肉"
+    },
+    {
+      "id": "fish",
+      "name_zh": "鱼"
+    },
+    {
+      "id": "veggie",
+      "name_zh": "蔬菜"
+    },
+    {
+      "id": "fruit",
+      "name_zh": "水果"
+    },
+    {
+      "id": "egg",
+      "name_zh": "蛋"
+    },
+    {
+      "id": "dairy",
+      "name_zh": "乳制品"
+    },
+    {
+      "id": "sweetener",
+      "name_zh": "甜味剂"
+    },
+    {
+      "id": "fat",
+      "name_zh": "脂肪"
+    },
+    {
+      "id": "monster",
+      "name_zh": "怪物食物"
+    },
+    {
+      "id": "decoration",
+      "name_zh": "装饰"
+    },
+    {
+      "id": "magic",
+      "name_zh": "魔法"
+    },
+    {
+      "id": "inedible",
+      "name_zh": "不可食用"
+    },
+    {
+      "id": "frozen",
+      "name_zh": "冰（辅助）"
+    },
+    {
+      "id": "seed",
+      "name_zh": "种子（辅助）"
+    }
+  ]
+}
